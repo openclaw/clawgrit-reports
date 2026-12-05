@@ -1,0 +1,247 @@
+{
+  "node": "v24.22.1",
+  "runs": 3,
+  "warmup": 1,
+  "timeoutMs": 30000,
+  "cpuProfDir": null,
+  "heapProfDir": null,
+  "primary": {
+    "entry": "/home/runner/work/openclaw/openclaw/openclaw.mjs",
+    "executionMode": "native",
+    "cases": [
+      {
+        "id": "gatewayHealthJsonWarmState",
+        "name": "gateway health --json (warm state)",
+        "args": [
+          "gateway",
+          "health",
+          "--json"
+        ],
+        "contract": null,
+        "warmupSamples": [
+          {
+            "ms": 1316.831614,
+            "firstOutputMs": 1269.827453,
+            "maxRssMb": 68.765625,
+            "startedAt": "2026-12-05T05:36:13.447Z",
+            "endedAt": "2026-12-05T05:36:14.764Z",
+            "exitCode": 0,
+            "signal": null
+          }
+        ],
+        "samples": [
+          {
+            "ms": 1346.490688,
+            "firstOutputMs": 1299.803059,
+            "maxRssMb": 68.8515625,
+            "startedAt": "2026-12-05T05:36:14.764Z",
+            "endedAt": "2026-12-05T05:36:16.111Z",
+            "exitCode": 0,
+            "signal": null
+          },
+          {
+            "ms": 1144.453964,
+            "firstOutputMs": 1097.867123,
+            "maxRssMb": 68.91796875,
+            "startedAt": "2026-12-05T05:36:16.111Z",
+            "endedAt": "2026-12-05T05:36:17.256Z",
+            "exitCode": 0,
+            "signal": null
+          },
+          {
+            "ms": 1167.222944,
+            "firstOutputMs": 1116.904777,
+            "maxRssMb": 68.7890625,
+            "startedAt": "2026-12-05T05:36:17.256Z",
+            "endedAt": "2026-12-05T05:36:18.424Z",
+            "exitCode": 0,
+            "signal": null
+          }
+        ],
+        "summary": {
+          "sampleCount": 3,
+          "durationMs": {
+            "avg": 1219.3891986666667,
+            "p50": 1167.222944,
+            "p95": 1346.490688,
+            "min": 1144.453964,
+            "max": 1346.490688
+          },
+          "firstOutputMs": {
+            "avg": 1171.5249863333331,
+            "p50": 1116.904777,
+            "p95": 1299.803059,
+            "min": 1097.867123,
+            "max": 1299.803059
+          },
+          "maxRssMb": {
+            "avg": 68.85286458333333,
+            "p50": 68.8515625,
+            "p95": 68.91796875,
+            "min": 68.7890625,
+            "max": 68.91796875
+          },
+          "exitSummary": "code:0x3"
+        }
+      },
+      {
+        "id": "gatewayHealthJsonFreshState",
+        "name": "gateway health --json (fresh state)",
+        "args": [
+          "gateway",
+          "health",
+          "--json"
+        ],
+        "contract": null,
+        "warmupSamples": [
+          {
+            "ms": 1023.086119,
+            "firstOutputMs": 979.180916,
+            "maxRssMb": 68.8203125,
+            "startedAt": "2026-12-05T05:36:18.425Z",
+            "endedAt": "2026-12-05T05:36:19.448Z",
+            "exitCode": 0,
+            "signal": null
+          }
+        ],
+        "samples": [
+          {
+            "ms": 976.458288,
+            "firstOutputMs": 930.448298,
+            "maxRssMb": 69.015625,
+            "startedAt": "2026-12-05T05:36:19.449Z",
+            "endedAt": "2026-12-05T05:36:20.425Z",
+            "exitCode": 0,
+            "signal": null
+          },
+          {
+            "ms": 1068.889647,
+            "firstOutputMs": 1016.942974,
+            "maxRssMb": 69.18359375,
+            "startedAt": "2026-12-05T05:36:20.426Z",
+            "endedAt": "2026-12-05T05:36:21.495Z",
+            "exitCode": 0,
+            "signal": null
+          },
+          {
+            "ms": 979.469878,
+            "firstOutputMs": 932.567021,
+            "maxRssMb": 68.5859375,
+            "startedAt": "2026-12-05T05:36:21.495Z",
+            "endedAt": "2026-12-05T05:36:22.475Z",
+            "exitCode": 0,
+            "signal": null
+          }
+        ],
+        "summary": {
+          "sampleCount": 3,
+          "durationMs": {
+            "avg": 1008.2726043333333,
+            "p50": 979.469878,
+            "p95": 1068.889647,
+            "min": 976.458288,
+            "max": 1068.889647
+          },
+          "firstOutputMs": {
+            "avg": 959.9860976666668,
+            "p50": 932.567021,
+            "p95": 1016.942974,
+            "min": 930.448298,
+            "max": 1016.942974
+          },
+          "maxRssMb": {
+            "avg": 68.92838541666667,
+            "p50": 69.015625,
+            "p95": 69.18359375,
+            "min": 68.5859375,
+            "max": 69.18359375
+          },
+          "exitSummary": "code:0x3"
+        }
+      },
+      {
+        "id": "configGetGatewayPort",
+        "name": "config get gateway.port",
+        "args": [
+          "config",
+          "get",
+          "gateway.port"
+        ],
+        "expectedExitCodes": [
+          0,
+          1
+        ],
+        "expectedNonzeroOutputIncludes": [
+          "Config path not found: gateway.port"
+        ],
+        "contract": null,
+        "warmupSamples": [
+          {
+            "ms": 1094.221572,
+            "firstOutputMs": 1030.737541,
+            "maxRssMb": 68.76171875,
+            "startedAt": "2026-12-05T05:36:22.475Z",
+            "endedAt": "2026-12-05T05:36:23.569Z",
+            "exitCode": 0,
+            "signal": null
+          }
+        ],
+        "samples": [
+          {
+            "ms": 1111.666089,
+            "firstOutputMs": 1046.895438,
+            "maxRssMb": 68.6640625,
+            "startedAt": "2026-12-05T05:36:23.570Z",
+            "endedAt": "2026-12-05T05:36:24.682Z",
+            "exitCode": 0,
+            "signal": null
+          },
+          {
+            "ms": 1101.491438,
+            "firstOutputMs": 1038.671315,
+            "maxRssMb": 68.81640625,
+            "startedAt": "2026-12-05T05:36:24.682Z",
+            "endedAt": "2026-12-05T05:36:25.784Z",
+            "exitCode": 0,
+            "signal": null
+          },
+          {
+            "ms": 1103.108462,
+            "firstOutputMs": 1039.460418,
+            "maxRssMb": 68.79296875,
+            "startedAt": "2026-12-05T05:36:25.784Z",
+            "endedAt": "2026-12-05T05:36:26.887Z",
+            "exitCode": 0,
+            "signal": null
+          }
+        ],
+        "summary": {
+          "sampleCount": 3,
+          "durationMs": {
+            "avg": 1105.4219963333335,
+            "p50": 1103.108462,
+            "p95": 1111.666089,
+            "min": 1101.491438,
+            "max": 1111.666089
+          },
+          "firstOutputMs": {
+            "avg": 1041.6757236666665,
+            "p50": 1039.460418,
+            "p95": 1046.895438,
+            "min": 1038.671315,
+            "max": 1046.895438
+          },
+          "maxRssMb": {
+            "avg": 68.7578125,
+            "p50": 68.79296875,
+            "p95": 68.81640625,
+            "min": 68.6640625,
+            "max": 68.81640625
+          },
+          "exitSummary": "code:0x3"
+        }
+      }
+    ]
+  },
+  "secondary": null
+}
