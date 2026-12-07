@@ -1,58 +1,65 @@
 <!--
-Write for someone inspecting OpenClaw performance reports who has not read the
-code. The title and opening explanation should make sense without the diff or
-a linked issue. Name the affected task and the symptom or outcome rather than
-leading with filenames, internal identifiers, or implementation details.
+Optional linked context:
+Add a visible `Closes #<issue-number>` or `Related: #<issue-number>` line
+below this comment.
 
-Example title: "fix: make the latest report link open the matching benchmark run"
-Rather than: "fix: update pointer path serialization"
-For maintenance-only work, name the actual contributor or operator workflow.
-Link related issues or report runs when useful; do not invent a bug or benefit.
+Write for someone who uses OpenClaw but has not read the code. The title and
+opening problem statement should make sense without the diff or linked issue.
+
+Required PR title:
+type: <what changes for the person affected>
+Types: feat, fix, improve, refactor, docs, chore.
+Use a parenthesized scope only when it helps that reader.
+
+Name the affected task and the symptom or outcome, not the implementation:
+Good: fix: keep automations running when you open another chat
+Bad: fix(cron): guard missing session IDs during authority restoration
+Good: fix: let users sign in again after their session expires
+Bad: fix(auth): add a null check to the token refresh handler
+
+For internal-only work, name the actual developer or operator workflow affected.
+
+For fork branch edits, follow CONTRIBUTING.md.
 -->
 
 ## What Problem This Solves
 
 <!--
-In 1–3 plain sentences, say who is affected, what happens today, and why it
-matters to them. For a bug, name the trigger if known. For a feature or internal
-work, describe the need in the actual workflow without inventing harm.
-Could a reader understand the problem without knowing your proposed fix?
+Describe the concrete user, product, or operational problem.
+What prompted this PR? Write for a reviewer who wasn't there. If a report or
+incident led to the change, give just enough of the example to explain what
+someone was trying to do, what happened instead, and why that mattered. For a
+feature or preventive change, name the task or risk that motivated it without
+presenting a possible failure as something that already happened.
 
-Good: "Background checks can use up a new user's model allowance before they've
-asked the assistant to monitor anything."
-Bad: "Turn off periodic checks on fresh installs."
+Good: "I asked the agent to run a command I'd just tested in my terminal. It
+quoted an earlier CLI error as its reason for declining, so I never got to see
+whether the same command worked from the agent's shell."
+Too vague: "The CLI error can lead to unintended behavior."
 -->
 
 ## User Impact
 
 <!--
-Lead with what report readers, contributors, or operators can now do or expect.
-For internal-only work, say there is no user-visible change. Keep important
-risks, compatibility changes, and required actions visible here.
-Distinguish archive/navigation improvements from measured OpenClaw performance
-changes; editing report guidance does not establish a benchmark improvement.
+What can the affected person do or expect after this change? Name any required
+action and material risk, including breaking changes or migrations. For internal
+work, describe the workflow outcome and say when there is no user-visible change.
 -->
 
 ## Why This Change Was Made
 
 <!--
-Briefly explain how the change addresses the need. Keep implementation details
-only when they clarify behavior or a material tradeoff. Put long file lists,
-root-cause walkthroughs, or other supporting detail in links or optional
-<details>; do not hide risks or required actions there.
+Why address the problem this way? Explain the decision the diff can't show.
+For example, why remove the instructions from an error but keep the check that
+refused the call? Mention an alternative only if it helps explain that choice.
 -->
 
 ## Evidence
 
 <!--
-Start with the behavior checked and the observed result, not a list of commands.
-For a report or latest-pointer change, useful evidence may show that the linked
-summary exists and matches the intended source revision, run, attempt, and lane.
-For a performance claim, identify the compared runs, measurement conditions,
-and limitations; do not imply a live-provider run is equivalent to a mock run.
-For maintenance or documentation changes, describe the relevant inspection or
-focused check and its result. Include meaningful gaps and what was not tested.
-Link reports, CI, redacted output, or other relevant proof. Exact commands,
-commit hashes, and long output can go in links or optional <details> after the
-plain-language result. Use only evidence actually collected.
+Say what you checked, what you observed, and what remains unknown. If you did
+not exercise the affected behavior, say so. Report inspection, focused tests,
+and CI only for what they showed; a planned check is not a result. Keep gaps
+visible and link long output. For visual changes, follow the PR visual-proof standard:
+https://github.com/openclaw/openclaw/blob/main/.agents/skills/openclaw-pr-maintainer/references/media.md#pr-visual-proof
 -->
