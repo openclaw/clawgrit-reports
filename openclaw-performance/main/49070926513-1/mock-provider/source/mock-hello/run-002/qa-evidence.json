@@ -1,0 +1,207 @@
+{
+  "kind": "openclaw.qa.evidence-summary",
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-13T05:37:39.644Z",
+  "evidenceMode": "full",
+  "entries": [
+    {
+      "test": {
+        "kind": "qa-scenario",
+        "id": "channel-chat-baseline",
+        "title": "Channel baseline conversation",
+        "source": {
+          "path": "qa/scenarios/channels/channel-chat-baseline.yaml"
+        }
+      },
+      "coverage": [
+        {
+          "id": "channels.mention-gating",
+          "role": "primary"
+        },
+        {
+          "id": "channels.mention-required-qa-channel",
+          "role": "secondary"
+        }
+      ],
+      "refs": [
+        {
+          "kind": "docs",
+          "path": "docs/channels/group-messages.md"
+        },
+        {
+          "kind": "docs",
+          "path": "docs/channels/qa-channel.md"
+        },
+        {
+          "kind": "code",
+          "path": "extensions/qa-channel/src/inbound.ts"
+        },
+        {
+          "kind": "code",
+          "path": "extensions/qa-lab/src/bus-state.ts"
+        }
+      ],
+      "execution": {
+        "runner": "host",
+        "environment": {
+          "ref": "48c19c874e86272d4c4608da5c06cc62437e8c19",
+          "os": "linux",
+          "nodeVersion": "v24.22.1"
+        },
+        "provider": {
+          "id": "openai",
+          "live": false,
+          "model": {
+            "name": "gpt-5.6-luna",
+            "ref": "mock-openai/gpt-5.6-luna"
+          },
+          "fixture": "mock-openai"
+        },
+        "channel": {
+          "id": "qa-channel",
+          "live": false
+        },
+        "packageSource": {
+          "kind": "source-checkout"
+        },
+        "artifacts": [
+          {
+            "kind": "scenario-observation",
+            "path": "artifacts/occurrences/bf4f9703-89d0-48d9-a342-b1d2bc7e5fb6.json",
+            "source": "qa-suite"
+          },
+          {
+            "kind": "summary",
+            "path": "qa-suite-summary.json",
+            "source": "qa-suite"
+          },
+          {
+            "kind": "report",
+            "path": "qa-suite-report.md",
+            "source": "qa-suite"
+          }
+        ]
+      },
+      "result": {
+        "status": "pass"
+      },
+      "binding": {
+        "occurrenceId": "bf4f9703-89d0-48d9-a342-b1d2bc7e5fb6",
+        "assertionId": null,
+        "receiptId": "bf4f9703-89d0-48d9-a342-b1d2bc7e5fb6:runtime"
+      },
+      "effective": true
+    }
+  ],
+  "occurrences": [
+    {
+      "id": "8eaaa89d-5792-42f9-97bc-3920f7ba9a77",
+      "parentCell": {
+        "scenarioId": "channel-chat-baseline",
+        "executionKind": "flow",
+        "channel": "qa-channel"
+      },
+      "scenario": {
+        "kind": "instance",
+        "resultOccurrenceId": "bf4f9703-89d0-48d9-a342-b1d2bc7e5fb6"
+      },
+      "retryOf": null,
+      "terminalStatus": null,
+      "assertions": null,
+      "launch": {
+        "source": {
+          "ref": "48c19c874e86272d4c4608da5c06cc62437e8c19",
+          "integrity": "git:48c19c874e86272d4c4608da5c06cc62437e8c19"
+        },
+        "runtime": {
+          "id": "node",
+          "version": "v24.22.1"
+        },
+        "package": null,
+        "protocol": null,
+        "accountRef": null,
+        "proofClass": null
+      },
+      "receipts": []
+    },
+    {
+      "id": "bf4f9703-89d0-48d9-a342-b1d2bc7e5fb6",
+      "parentCell": {
+        "scenarioId": "channel-chat-baseline",
+        "executionKind": "flow",
+        "channel": "qa-channel"
+      },
+      "scenario": {
+        "kind": "observation",
+        "instanceOccurrenceId": "8eaaa89d-5792-42f9-97bc-3920f7ba9a77"
+      },
+      "retryOf": null,
+      "terminalStatus": "pass",
+      "assertions": null,
+      "launch": {
+        "source": {
+          "ref": "48c19c874e86272d4c4608da5c06cc62437e8c19",
+          "integrity": "git:48c19c874e86272d4c4608da5c06cc62437e8c19"
+        },
+        "runtime": {
+          "id": "node",
+          "version": "v24.22.1"
+        },
+        "package": null,
+        "protocol": null,
+        "accountRef": null,
+        "proofClass": null
+      },
+      "receipts": [
+        {
+          "id": "bf4f9703-89d0-48d9-a342-b1d2bc7e5fb6:prepared",
+          "phase": "prepared",
+          "identity": {
+            "source": {
+              "ref": "48c19c874e86272d4c4608da5c06cc62437e8c19",
+              "integrity": "git:48c19c874e86272d4c4608da5c06cc62437e8c19"
+            },
+            "runtime": {
+              "id": "node",
+              "version": "v24.22.1"
+            },
+            "package": null,
+            "protocol": null,
+            "accountRef": null,
+            "proofClass": null
+          },
+          "artifact": {
+            "kind": "scenario-observation",
+            "path": "artifacts/occurrences/bf4f9703-89d0-48d9-a342-b1d2bc7e5fb6.json",
+            "source": "qa-suite",
+            "sha256": "d8442b45975895bdf35169482c600d68d4f061d6483368cf4cbeecc0553c8b66"
+          }
+        },
+        {
+          "id": "bf4f9703-89d0-48d9-a342-b1d2bc7e5fb6:runtime",
+          "phase": "runtime",
+          "identity": {
+            "source": {
+              "ref": null,
+              "integrity": null
+            },
+            "runtime": {
+              "id": "openclaw",
+              "version": "2026.12.10"
+            },
+            "package": null,
+            "protocol": "gateway:4",
+            "accountRef": null,
+            "proofClass": null
+          },
+          "artifact": {
+            "kind": "scenario-observation",
+            "path": "artifacts/occurrences/bf4f9703-89d0-48d9-a342-b1d2bc7e5fb6.json",
+            "source": "qa-suite",
+            "sha256": "d8442b45975895bdf35169482c600d68d4f061d6483368cf4cbeecc0553c8b66"
+          }
+        }
+      ]
+    }
+  ]
+}
