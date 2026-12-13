@@ -34,11 +34,21 @@ jobs:
       matrix:
         # Maintainers keep this list aligned with supported source languages.
         language: [actions, javascript-typescript]
+        include:
+          - language: actions
+            # Include workflow helpers and action metadata anywhere in the repository.
+            checkout-paths: |
+              /.github/
+              /scripts/
+              **/action.yml
+              **/action.yaml
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          sparse-checkout: ${{ matrix.checkout-paths }}
+          sparse-checkout-cone-mode: ${{ matrix.language != 'actions' }}
 
       - name: Initialize CodeQL
         uses: github/codeql-action/init@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4
