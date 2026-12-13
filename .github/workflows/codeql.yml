@@ -42,13 +42,21 @@ jobs:
               /scripts/
               **/action.yml
               **/action.yaml
+          - language: javascript-typescript
+            # Skip two generated report payloads. Keep directories with the same names in scope.
+            checkout-paths: |
+              /*
+              !/openclaw-performance/*/*/*/report.json
+              !/openclaw-performance/*/*/*/source/gateway-cpu/gateway-startup-bench.json
+              /openclaw-performance/*/*/*/report.json/
+              /openclaw-performance/*/*/*/source/gateway-cpu/gateway-startup-bench.json/
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
           sparse-checkout: ${{ matrix.checkout-paths }}
-          sparse-checkout-cone-mode: ${{ matrix.language != 'actions' }}
+          sparse-checkout-cone-mode: false
 
       - name: Initialize CodeQL
         uses: github/codeql-action/init@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4
