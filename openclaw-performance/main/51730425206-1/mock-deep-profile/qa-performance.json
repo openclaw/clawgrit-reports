@@ -1,0 +1,3087 @@
+{
+  "schemaVersion": "qa-performance.v1",
+  "methodology": "qa-owned-process-tree-v1",
+  "targetSha": "2578d6dcb41598566186339ebacddea13245c78e",
+  "harnessSha": "2578d6dcb41598566186339ebacddea13245c78e",
+  "targetRoot": "/srv/openclaw-performance/openclaw",
+  "startedAt": "2026-12-25T05:24:04.071Z",
+  "finishedAt": "2026-12-25T05:27:20.889Z",
+  "profile": "diagnostic",
+  "lane": "mock-deep-profile",
+  "repeat": 1,
+  "model": "mock-openai/gpt-5.6-luna",
+  "host": {
+    "platform": "linux",
+    "arch": "x64",
+    "node": "v24.22.1",
+    "cpuModel": "Intel(R) Xeon(R) 6975P-C",
+    "cpuCount": 4,
+    "totalMemoryBytes": 16464277504,
+    "loadAverage": [
+      2.65,
+      1.96,
+      0.86
+    ]
+  },
+  "coverage": {
+    "expected": [
+      "gateway-performance:many-bundled-plugins#1",
+      "agent-cold-warm-message:mock-openai-provider#1"
+    ],
+    "observed": [
+      "gateway-performance:many-bundled-plugins#1",
+      "agent-cold-warm-message:mock-openai-provider#1"
+    ],
+    "missing": []
+  },
+  "samples": [
+    {
+      "scenario": "gateway-performance",
+      "fixture": "many-bundled-plugins",
+      "boundary": "gateway-process",
+      "repeat": 1,
+      "fixtureSha256": "fe57dc8d2dc208c053a47d85ca5ae0bcd4ef9a810a4088821f3add9f58383b2a",
+      "configSha256": "7796c680cbe96755fe6e3efa97c8c66df136a1363512f73472d8a2a92e0fe855",
+      "instrumentation": "cpu-heap-trace",
+      "status": "pass",
+      "cleanup": "confirmed",
+      "assertions": [
+        {
+          "name": "real-gateway-ready",
+          "passed": true
+        },
+        {
+          "name": "status:structured-output",
+          "passed": true
+        },
+        {
+          "name": "status:gateway-still-ready",
+          "passed": true
+        },
+        {
+          "name": "plugins-list:structured-output",
+          "passed": true
+        },
+        {
+          "name": "all-pressure-plugins-discovered",
+          "passed": true
+        },
+        {
+          "name": "plugins-list:gateway-still-ready",
+          "passed": true
+        },
+        {
+          "name": "models-list:structured-output",
+          "passed": true
+        },
+        {
+          "name": "models-list:gateway-still-ready",
+          "passed": true
+        },
+        {
+          "name": "warm-restart-ready",
+          "passed": true
+        },
+        {
+          "name": "health-tail-0",
+          "passed": true
+        },
+        {
+          "name": "health-tail-1",
+          "passed": true
+        },
+        {
+          "name": "health-tail-2",
+          "passed": true
+        },
+        {
+          "name": "health-tail-3",
+          "passed": true
+        },
+        {
+          "name": "health-tail-4",
+          "passed": true
+        },
+        {
+          "name": "health-tail-5",
+          "passed": true
+        },
+        {
+          "name": "health-tail-6",
+          "passed": true
+        },
+        {
+          "name": "health-tail-7",
+          "passed": true
+        },
+        {
+          "name": "health-tail-8",
+          "passed": true
+        },
+        {
+          "name": "health-tail-9",
+          "passed": true
+        },
+        {
+          "name": "health-tail-10",
+          "passed": true
+        },
+        {
+          "name": "health-tail-11",
+          "passed": true
+        },
+        {
+          "name": "health-tail-12",
+          "passed": true
+        },
+        {
+          "name": "health-tail-13",
+          "passed": true
+        },
+        {
+          "name": "health-tail-14",
+          "passed": true
+        },
+        {
+          "name": "health-tail-15",
+          "passed": true
+        },
+        {
+          "name": "health-tail-16",
+          "passed": true
+        },
+        {
+          "name": "health-tail-17",
+          "passed": true
+        },
+        {
+          "name": "health-tail-18",
+          "passed": true
+        },
+        {
+          "name": "health-tail-19",
+          "passed": true
+        },
+        {
+          "name": "no-missing-dependencies-or-plugin-failures",
+          "passed": true
+        }
+      ],
+      "phases": [
+        {
+          "name": "cold-start",
+          "role": "gateway-tree",
+          "durationMs": 10906.767160000003,
+          "metrics": {
+            "cpuPercentMax": 244.26838549173132,
+            "rootCpuPercentMax": 259.7612648509676,
+            "rootRssPeakBytes": 1497292800,
+            "eventLoopMaxMs": 737.148927
+          },
+          "resources": [
+            {
+              "atMs": 166.27469500000007,
+              "rootPid": 10389,
+              "rssBytes": 53612544,
+              "cpuMs": 30,
+              "rootRssBytes": 56651776,
+              "rootCpuMs": 30,
+              "collectionMs": 22.807494000007864,
+              "harnessRssBytes": 915832832
+            },
+            {
+              "atMs": 355.42130500001076,
+              "rootPid": 10389,
+              "rssBytes": 103522304,
+              "cpuMs": 260,
+              "rootRssBytes": 103522304,
+              "rootCpuMs": 260,
+              "collectionMs": 13.225078000003123,
+              "harnessRssBytes": 915832832
+            },
+            {
+              "atMs": 604.8814590000111,
+              "rootPid": 10389,
+              "rssBytes": 164884480,
+              "cpuMs": 560,
+              "rootRssBytes": 164888576,
+              "rootCpuMs": 560,
+              "collectionMs": 12.82748900000297,
+              "harnessRssBytes": 916094976
+            },
+            {
+              "atMs": 855.6002380000136,
+              "rootPid": 10389,
+              "rssBytes": 186937344,
+              "cpuMs": 880,
+              "rootRssBytes": 186937344,
+              "rootCpuMs": 880,
+              "collectionMs": 12.9347129999951,
+              "harnessRssBytes": 916094976
+            },
+            {
+              "atMs": 1105.8746690000116,
+              "rootPid": 10389,
+              "rssBytes": 254713856,
+              "cpuMs": 1220,
+              "rootRssBytes": 254713856,
+              "rootCpuMs": 1220,
+              "collectionMs": 16.115618999989238,
+              "harnessRssBytes": 916488192
+            },
+            {
+              "atMs": 1356.5356660000107,
+              "rootPid": 10389,
+              "rssBytes": 403050496,
+              "cpuMs": 1670,
+              "rootRssBytes": 324362240,
+              "rootCpuMs": 1560,
+              "collectionMs": 18.322627999994438,
+              "harnessRssBytes": 916488192
+            },
+            {
+              "atMs": 1606.4062140000024,
+              "rootPid": 10389,
+              "rssBytes": 490762240,
+              "cpuMs": 2290,
+              "rootRssBytes": 367411200,
+              "rootCpuMs": 1880,
+              "collectionMs": 16.135210000007646,
+              "harnessRssBytes": 916619264
+            },
+            {
+              "atMs": 1856.0651900000084,
+              "rootPid": 10389,
+              "rssBytes": 538484736,
+              "cpuMs": 2720,
+              "rootRssBytes": 400277504,
+              "rootCpuMs": 2260,
+              "collectionMs": 14.605930000005173,
+              "harnessRssBytes": 916619264
+            },
+            {
+              "atMs": 2107.305871000004,
+              "rootPid": 10389,
+              "rssBytes": 575361024,
+              "cpuMs": 3080,
+              "rootRssBytes": 437149696,
+              "rootCpuMs": 2620,
+              "collectionMs": 13.25057299999753,
+              "harnessRssBytes": 916619264
+            },
+            {
+              "atMs": 2357.83640700001,
+              "rootPid": 10389,
+              "rssBytes": 603721728,
+              "cpuMs": 3390,
+              "rootRssBytes": 465543168,
+              "rootCpuMs": 2930,
+              "collectionMs": 12.298127000001841,
+              "harnessRssBytes": 916619264
+            },
+            {
+              "atMs": 2607.8950310000073,
+              "rootPid": 10389,
+              "rssBytes": 626581504,
+              "cpuMs": 3890,
+              "rootRssBytes": 488370176,
+              "rootCpuMs": 3430,
+              "collectionMs": 13.67293200000131,
+              "harnessRssBytes": 916881408
+            },
+            {
+              "atMs": 2858.8220490000094,
+              "rootPid": 10389,
+              "rssBytes": 638447616,
+              "cpuMs": 4250,
+              "rootRssBytes": 500236288,
+              "rootCpuMs": 3790,
+              "collectionMs": 13.794563999996171,
+              "harnessRssBytes": 916881408
+            },
+            {
+              "atMs": 3109.778336000003,
+              "rootPid": 10389,
+              "rssBytes": 669892608,
+              "cpuMs": 4620,
+              "rootRssBytes": 531689472,
+              "rootCpuMs": 4160,
+              "collectionMs": 13.730827000006684,
+              "harnessRssBytes": 916881408
+            },
+            {
+              "atMs": 3359.147263000006,
+              "rootPid": 10389,
+              "rssBytes": 727560192,
+              "cpuMs": 4950,
+              "rootRssBytes": 589348864,
+              "rootCpuMs": 4490,
+              "collectionMs": 13.711334999999963,
+              "harnessRssBytes": 916881408
+            },
+            {
+              "atMs": 3608.9391300000134,
+              "rootPid": 10389,
+              "rssBytes": 740110336,
+              "cpuMs": 5250,
+              "rootRssBytes": 601899008,
+              "rootCpuMs": 4790,
+              "collectionMs": 12.14561199999298,
+              "harnessRssBytes": 916881408
+            },
+            {
+              "atMs": 3859.723348000014,
+              "rootPid": 10389,
+              "rssBytes": 738295808,
+              "cpuMs": 5620,
+              "rootRssBytes": 600084480,
+              "rootCpuMs": 5160,
+              "collectionMs": 11.032485999996425,
+              "harnessRssBytes": 916881408
+            },
+            {
+              "atMs": 4109.464928000001,
+              "rootPid": 10389,
+              "rssBytes": 742629376,
+              "cpuMs": 6020,
+              "rootRssBytes": 604418048,
+              "rootCpuMs": 5560,
+              "collectionMs": 12.585008000009111,
+              "harnessRssBytes": 916881408
+            },
+            {
+              "atMs": 4359.147360000003,
+              "rootPid": 10389,
+              "rssBytes": 654413824,
+              "cpuMs": 5690,
+              "rootRssBytes": 597921792,
+              "rootCpuMs": 5660,
+              "collectionMs": 13.832779000003939,
+              "harnessRssBytes": 916881408
+            },
+            {
+              "atMs": 4609.825655000008,
+              "rootPid": 10389,
+              "rssBytes": 677294080,
+              "cpuMs": 6050,
+              "rootRssBytes": 620773376,
+              "rootCpuMs": 6020,
+              "collectionMs": 10.701205000004848,
+              "harnessRssBytes": 916881408
+            },
+            {
+              "atMs": 4860.300097000014,
+              "rootPid": 10389,
+              "rssBytes": 695103488,
+              "cpuMs": 6390,
+              "rootRssBytes": 638631936,
+              "rootCpuMs": 6360,
+              "collectionMs": 11.66525899998669,
+              "harnessRssBytes": 916881408
+            },
+            {
+              "atMs": 5113.862811000014,
+              "rootPid": 10389,
+              "rssBytes": 794001408,
+              "cpuMs": 6940,
+              "rootRssBytes": 737464320,
+              "rootCpuMs": 6910,
+              "collectionMs": 20.262587999997777,
+              "harnessRssBytes": 916881408
+            },
+            {
+              "atMs": 5364.830422000014,
+              "rootPid": 10389,
+              "rssBytes": 849657856,
+              "cpuMs": 7330,
+              "rootRssBytes": 793120768,
+              "rootCpuMs": 7300,
+              "collectionMs": 14.849948999995831,
+              "harnessRssBytes": 916881408
+            },
+            {
+              "atMs": 5614.841801000002,
+              "rootPid": 10389,
+              "rssBytes": 940101632,
+              "cpuMs": 7670,
+              "rootRssBytes": 810307584,
+              "rootCpuMs": 7550,
+              "collectionMs": 12.91295500000706,
+              "harnessRssBytes": 903974912
+            },
+            {
+              "atMs": 5865.640005000008,
+              "rootPid": 10389,
+              "rssBytes": 981700608,
+              "cpuMs": 7960,
+              "rootRssBytes": 821858304,
+              "rootCpuMs": 7690,
+              "collectionMs": 11.565554000000702,
+              "harnessRssBytes": 903770112
+            },
+            {
+              "atMs": 6115.2508360000065,
+              "rootPid": 10389,
+              "rssBytes": 1004195840,
+              "cpuMs": 8270,
+              "rootRssBytes": 844353536,
+              "rootCpuMs": 8000,
+              "collectionMs": 11.763105000005453,
+              "harnessRssBytes": 903770112
+            },
+            {
+              "atMs": 6365.042167000007,
+              "rootPid": 10389,
+              "rssBytes": 1034219520,
+              "cpuMs": 8610,
+              "rootRssBytes": 874389504,
+              "rootCpuMs": 8340,
+              "collectionMs": 13.877152000000933,
+              "harnessRssBytes": 903770112
+            },
+            {
+              "atMs": 6615.314903000006,
+              "rootPid": 10389,
+              "rssBytes": 1056096256,
+              "cpuMs": 8950,
+              "rootRssBytes": 896233472,
+              "rootCpuMs": 8680,
+              "collectionMs": 11.743417000005138,
+              "harnessRssBytes": 903770112
+            },
+            {
+              "atMs": 6865.393401000008,
+              "rootPid": 10389,
+              "rssBytes": 1144971264,
+              "cpuMs": 9310,
+              "rootRssBytes": 906649600,
+              "rootCpuMs": 8930,
+              "collectionMs": 14.645963999995729,
+              "harnessRssBytes": 903770112
+            },
+            {
+              "atMs": 7114.98083,
+              "rootPid": 10389,
+              "rssBytes": 1200963584,
+              "cpuMs": 9900,
+              "rootRssBytes": 962646016,
+              "rootCpuMs": 9520,
+              "collectionMs": 12.74431700000423,
+              "harnessRssBytes": 903770112
+            },
+            {
+              "atMs": 7365.445452,
+              "rootPid": 10389,
+              "rssBytes": 1257230336,
+              "cpuMs": 10250,
+              "rootRssBytes": 986882048,
+              "rootCpuMs": 9680,
+              "collectionMs": 11.637536000009277,
+              "harnessRssBytes": 903770112
+            },
+            {
+              "atMs": 7615.417095000012,
+              "rootPid": 10389,
+              "rssBytes": 1337303040,
+              "cpuMs": 10600,
+              "rootRssBytes": 1066971136,
+              "rootCpuMs": 10030,
+              "collectionMs": 16.394029999995837,
+              "harnessRssBytes": 903770112
+            },
+            {
+              "atMs": 7864.935224000001,
+              "rootPid": 10389,
+              "rssBytes": 1365458944,
+              "cpuMs": 10990,
+              "rootRssBytes": 1095110656,
+              "rootCpuMs": 10420,
+              "collectionMs": 11.992361000011442,
+              "harnessRssBytes": 903770112
+            },
+            {
+              "atMs": 8115.110515000008,
+              "rootPid": 10389,
+              "rssBytes": 1385410560,
+              "cpuMs": 11390,
+              "rootRssBytes": 1115058176,
+              "rootCpuMs": 10820,
+              "collectionMs": 11.261702000003424,
+              "harnessRssBytes": 903770112
+            },
+            {
+              "atMs": 8365.049411,
+              "rootPid": 10389,
+              "rssBytes": 1390809088,
+              "cpuMs": 11740,
+              "rootRssBytes": 1120456704,
+              "rootCpuMs": 11170,
+              "collectionMs": 11.866477000003215,
+              "harnessRssBytes": 903770112
+            },
+            {
+              "atMs": 8615.041571000009,
+              "rootPid": 10389,
+              "rssBytes": 1406566400,
+              "cpuMs": 12140,
+              "rootRssBytes": 1136214016,
+              "rootCpuMs": 11570,
+              "collectionMs": 12.829188000003342,
+              "harnessRssBytes": 903770112
+            },
+            {
+              "atMs": 8865.307422000013,
+              "rootPid": 10389,
+              "rssBytes": 1420795904,
+              "cpuMs": 12670,
+              "rootRssBytes": 1150447616,
+              "rootCpuMs": 12100,
+              "collectionMs": 23.6141299999872,
+              "harnessRssBytes": 901173248
+            },
+            {
+              "atMs": 9115.467715000006,
+              "rootPid": 10389,
+              "rssBytes": 1459732480,
+              "cpuMs": 13030,
+              "rootRssBytes": 1189380096,
+              "rootCpuMs": 12460,
+              "collectionMs": 16.70728099999542,
+              "harnessRssBytes": 901173248
+            },
+            {
+              "atMs": 9365.113842000006,
+              "rootPid": 10389,
+              "rssBytes": 1551757312,
+              "cpuMs": 13590,
+              "rootRssBytes": 1197551616,
+              "rootCpuMs": 12930,
+              "collectionMs": 13.960479000001214,
+              "harnessRssBytes": 901173248
+            },
+            {
+              "atMs": 9615.368524000005,
+              "rootPid": 10389,
+              "rssBytes": 1628610560,
+              "cpuMs": 14150,
+              "rootRssBytes": 1266397184,
+              "rootCpuMs": 13420,
+              "collectionMs": 36.02516699999978,
+              "harnessRssBytes": 901173248
+            },
+            {
+              "atMs": 9865.598288000008,
+              "rootPid": 10389,
+              "rssBytes": 1590378496,
+              "cpuMs": 14670,
+              "rootRssBytes": 1312976896,
+              "rootCpuMs": 14070,
+              "collectionMs": 16.79706699999224,
+              "harnessRssBytes": 901173248
+            },
+            {
+              "atMs": 10115.61511900001,
+              "rootPid": 10389,
+              "rssBytes": 1633710080,
+              "cpuMs": 15250,
+              "rootRssBytes": 1355337728,
+              "rootCpuMs": 14640,
+              "collectionMs": 19.912167000002228,
+              "harnessRssBytes": 901173248
+            },
+            {
+              "atMs": 10365.048922000002,
+              "rootPid": 10389,
+              "rssBytes": 1737592832,
+              "cpuMs": 15890,
+              "rootRssBytes": 1457065984,
+              "rootCpuMs": 15280,
+              "collectionMs": 17.99582900000678,
+              "harnessRssBytes": 901173248
+            },
+            {
+              "atMs": 10615.21822000001,
+              "rootPid": 10389,
+              "rssBytes": 1762254848,
+              "cpuMs": 16340,
+              "rootRssBytes": 1479823360,
+              "rootCpuMs": 15700,
+              "collectionMs": 13.49879399999918,
+              "harnessRssBytes": 901173248
+            },
+            {
+              "atMs": 10864.925023000003,
+              "rootPid": 10389,
+              "rssBytes": 1781633024,
+              "cpuMs": 16660,
+              "rootRssBytes": 1495597056,
+              "rootCpuMs": 15990,
+              "collectionMs": 10.057988000000478,
+              "harnessRssBytes": 901173248
+            },
+            {
+              "atMs": 10890.38663800001,
+              "rootPid": 10389,
+              "rssBytes": 1783115776,
+              "cpuMs": 16700,
+              "rootRssBytes": 1497018368,
+              "rootCpuMs": 16030.000000000002,
+              "collectionMs": 8.351561999996193,
+              "harnessRssBytes": 901173248
+            },
+            {
+              "atMs": 10898.923224000013,
+              "rootPid": 10389,
+              "rssBytes": 1783390208,
+              "cpuMs": 16700,
+              "rootRssBytes": 1497292800,
+              "rootCpuMs": 16030.000000000002,
+              "collectionMs": 7.668657999995048,
+              "harnessRssBytes": 901173248
+            }
+          ],
+          "sampling": {
+            "requestedIntervalMs": 250,
+            "observedMaxGapMs": 253.5627139999997,
+            "collectionMs": 664.3302850000182,
+            "observedPeakRssBytes": 1783390208,
+            "observedMaxCpuMs": 16700
+          }
+        },
+        {
+          "name": "status",
+          "role": "command-tree",
+          "durationMs": 3835.4398389999988,
+          "metrics": {
+            "cpuPercentMax": 123.61890763154939,
+            "rootCpuPercentMax": 123.61890763154939,
+            "rootRssPeakBytes": 473567232,
+            "eventLoopMaxMs": 792.723455
+          },
+          "resources": [
+            {
+              "atMs": 344.3332040000096,
+              "rootPid": 10681,
+              "rssBytes": 52805632,
+              "cpuMs": 20,
+              "rootRssBytes": 52887552,
+              "rootCpuMs": 20,
+              "collectionMs": 34.76360399999248,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 500.50560699999915,
+              "rootPid": 10681,
+              "rssBytes": 73093120,
+              "cpuMs": 120,
+              "rootRssBytes": 73093120,
+              "rootCpuMs": 120,
+              "collectionMs": 47.43889800000761,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 749.7322270000004,
+              "rootPid": 10681,
+              "rssBytes": 107528192,
+              "cpuMs": 350,
+              "rootRssBytes": 107544576,
+              "rootCpuMs": 350,
+              "collectionMs": 22.48879499999748,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 999.9745190000103,
+              "rootPid": 10681,
+              "rssBytes": 135626752,
+              "cpuMs": 580,
+              "rootRssBytes": 135639040,
+              "rootCpuMs": 580,
+              "collectionMs": 18.282121999989613,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 1250.2626750000054,
+              "rootPid": 10681,
+              "rssBytes": 192552960,
+              "cpuMs": 850,
+              "rootRssBytes": 192552960,
+              "rootCpuMs": 850,
+              "collectionMs": 50.87172799999826,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 1500.636181000009,
+              "rootPid": 10681,
+              "rssBytes": 198295552,
+              "cpuMs": 1060,
+              "rootRssBytes": 198295552,
+              "rootCpuMs": 1060,
+              "collectionMs": 19.41739499999676,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 1751.6168800000014,
+              "rootPid": 10681,
+              "rssBytes": 239390720,
+              "cpuMs": 1360,
+              "rootRssBytes": 239390720,
+              "rootCpuMs": 1360,
+              "collectionMs": 25.806347999998252,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 2001.9973010000103,
+              "rootPid": 10681,
+              "rssBytes": 268894208,
+              "cpuMs": 1610,
+              "rootRssBytes": 268902400,
+              "rootCpuMs": 1610,
+              "collectionMs": 16.229709999999614,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 2251.8166120000096,
+              "rootPid": 10681,
+              "rssBytes": 318496768,
+              "cpuMs": 1920,
+              "rootRssBytes": 318496768,
+              "rootCpuMs": 1920,
+              "collectionMs": 17.91898499999661,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 2504.6225520000007,
+              "rootPid": 10681,
+              "rssBytes": 374206464,
+              "cpuMs": 2200,
+              "rootRssBytes": 374206464,
+              "rootCpuMs": 2200,
+              "collectionMs": 24.648434000002453,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 2754.682058000006,
+              "rootPid": 10681,
+              "rssBytes": 404561920,
+              "cpuMs": 2400,
+              "rootRssBytes": 404561920,
+              "rootCpuMs": 2400,
+              "collectionMs": 17.867050000000745,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 3005.0864810000057,
+              "rootPid": 10681,
+              "rssBytes": 406085632,
+              "cpuMs": 2490,
+              "rootRssBytes": 406085632,
+              "rootCpuMs": 2490,
+              "collectionMs": 15.027623000001768,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 3255.354164000004,
+              "rootPid": 10681,
+              "rssBytes": 425095168,
+              "cpuMs": 2590,
+              "rootRssBytes": 425095168,
+              "rootCpuMs": 2590,
+              "collectionMs": 17.59013500000583,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 3506.124864000012,
+              "rootPid": 10681,
+              "rssBytes": 473567232,
+              "cpuMs": 2900,
+              "rootRssBytes": 473567232,
+              "rootCpuMs": 2900,
+              "collectionMs": 17.108018999992055,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 3756.526343000005,
+              "rootPid": 10681,
+              "rssBytes": null,
+              "cpuMs": null,
+              "rootRssBytes": null,
+              "rootCpuMs": null,
+              "collectionMs": 12.56750400000601,
+              "harnessRssBytes": 922931200
+            },
+            {
+              "atMs": 3819.4704029999994,
+              "rootPid": 10681,
+              "rssBytes": null,
+              "cpuMs": null,
+              "rootRssBytes": null,
+              "rootCpuMs": null,
+              "collectionMs": 15.887075000006007,
+              "harnessRssBytes": 922931200
+            }
+          ],
+          "sampling": {
+            "requestedIntervalMs": 250,
+            "observedMaxGapMs": 252.8059399999911,
+            "collectionMs": 373.91342499999155,
+            "observedPeakRssBytes": 473567232,
+            "observedMaxCpuMs": 2900
+          }
+        },
+        {
+          "name": "plugins-list",
+          "role": "command-tree",
+          "durationMs": 2470.982559000011,
+          "metrics": {
+            "cpuPercentMax": 143.8568049363642,
+            "rootCpuPercentMax": 143.8568049363642,
+            "rootRssPeakBytes": 348565504,
+            "eventLoopMaxMs": 478.412799
+          },
+          "resources": [
+            {
+              "atMs": 197.41211000000476,
+              "rootPid": 10861,
+              "rssBytes": 34930688,
+              "cpuMs": 0,
+              "rootRssBytes": 35151872,
+              "rootCpuMs": 0,
+              "collectionMs": 17.29481300000043,
+              "harnessRssBytes": 948752384
+            },
+            {
+              "atMs": 252.2949360000057,
+              "rootPid": 10861,
+              "rssBytes": 70410240,
+              "cpuMs": 80,
+              "rootRssBytes": 70410240,
+              "rootCpuMs": 80,
+              "collectionMs": 23.42712799999572,
+              "harnessRssBytes": 948752384
+            },
+            {
+              "atMs": 503.0145530000009,
+              "rootPid": 10861,
+              "rssBytes": 105119744,
+              "cpuMs": 330,
+              "rootRssBytes": 105119744,
+              "rootCpuMs": 330,
+              "collectionMs": 37.1984480000101,
+              "harnessRssBytes": 948752384
+            },
+            {
+              "atMs": 752.9475410000014,
+              "rootPid": 10861,
+              "rssBytes": 144654336,
+              "cpuMs": 580,
+              "rootRssBytes": 144658432,
+              "rootCpuMs": 580,
+              "collectionMs": 20.11793999999645,
+              "harnessRssBytes": 948752384
+            },
+            {
+              "atMs": 1002.5425190000096,
+              "rootPid": 10861,
+              "rssBytes": 198156288,
+              "cpuMs": 900,
+              "rootRssBytes": 194748416,
+              "rootCpuMs": 900,
+              "collectionMs": 21.277535999994143,
+              "harnessRssBytes": 948752384
+            },
+            {
+              "atMs": 1252.7324999999983,
+              "rootPid": 10861,
+              "rssBytes": 220729344,
+              "cpuMs": 1180,
+              "rootRssBytes": 220741632,
+              "rootCpuMs": 1180,
+              "collectionMs": 11.99843300000066,
+              "harnessRssBytes": 948883456
+            },
+            {
+              "atMs": 1502.1686830000108,
+              "rootPid": 10861,
+              "rssBytes": 336084992,
+              "cpuMs": 1500,
+              "rootRssBytes": 280965120,
+              "rootCpuMs": 1480,
+              "collectionMs": 19.174411999993026,
+              "harnessRssBytes": 948883456
+            },
+            {
+              "atMs": 1752.7152029999997,
+              "rootPid": 10861,
+              "rssBytes": 301793280,
+              "cpuMs": 1670,
+              "rootRssBytes": 301805568,
+              "rootCpuMs": 1670,
+              "collectionMs": 14.751233000002685,
+              "harnessRssBytes": 948883456
+            },
+            {
+              "atMs": 2002.9640530000033,
+              "rootPid": 10861,
+              "rssBytes": 338993152,
+              "cpuMs": 2029.9999999999998,
+              "rootRssBytes": 338993152,
+              "rootCpuMs": 2029.9999999999998,
+              "collectionMs": 18.417662000007113,
+              "harnessRssBytes": 948883456
+            },
+            {
+              "atMs": 2252.903621999998,
+              "rootPid": 10861,
+              "rssBytes": 348565504,
+              "cpuMs": 2160,
+              "rootRssBytes": 348565504,
+              "rootCpuMs": 2160,
+              "collectionMs": 10.673612000013236,
+              "harnessRssBytes": 948883456
+            },
+            {
+              "atMs": 2459.248240000001,
+              "rootPid": 10861,
+              "rssBytes": null,
+              "cpuMs": null,
+              "rootRssBytes": null,
+              "rootCpuMs": null,
+              "collectionMs": 11.641585000004852,
+              "harnessRssBytes": 950194176
+            }
+          ],
+          "sampling": {
+            "requestedIntervalMs": 250,
+            "observedMaxGapMs": 250.7196169999952,
+            "collectionMs": 205.97280200001842,
+            "observedPeakRssBytes": 348565504,
+            "observedMaxCpuMs": 2160
+          }
+        },
+        {
+          "name": "models-list",
+          "role": "command-tree",
+          "durationMs": 2555.2104739999922,
+          "metrics": {
+            "cpuPercentMax": 135.74497916552218,
+            "rootCpuPercentMax": 135.74497916552218,
+            "rootRssPeakBytes": 407420928,
+            "eventLoopMaxMs": 645.922815
+          },
+          "resources": [
+            {
+              "atMs": 190.24839399999473,
+              "rootPid": 10965,
+              "rssBytes": 52039680,
+              "cpuMs": 10,
+              "rootRssBytes": 52064256,
+              "rootCpuMs": 10,
+              "collectionMs": 13.725665000005392,
+              "harnessRssBytes": 946913280
+            },
+            {
+              "atMs": 250.39213899998867,
+              "rootPid": 10965,
+              "rssBytes": 73003008,
+              "cpuMs": 80,
+              "rootRssBytes": 73003008,
+              "rootCpuMs": 80,
+              "collectionMs": 10.86799400000018,
+              "harnessRssBytes": 946913280
+            },
+            {
+              "atMs": 500.51103599999624,
+              "rootPid": 10965,
+              "rssBytes": 131923968,
+              "cpuMs": 400,
+              "rootRssBytes": 131944448,
+              "rootCpuMs": 400,
+              "collectionMs": 11.210112000000663,
+              "harnessRssBytes": 946913280
+            },
+            {
+              "atMs": 750.0611899999931,
+              "rootPid": 10965,
+              "rssBytes": 195043328,
+              "cpuMs": null,
+              "rootRssBytes": 195047424,
+              "rootCpuMs": 750,
+              "collectionMs": 13.255004999999073,
+              "harnessRssBytes": 946913280
+            },
+            {
+              "atMs": 1000.4281639999972,
+              "rootPid": 10965,
+              "rssBytes": 239849472,
+              "cpuMs": 1060,
+              "rootRssBytes": 239849472,
+              "rootCpuMs": 1060,
+              "collectionMs": 11.886887999993633,
+              "harnessRssBytes": 946913280
+            },
+            {
+              "atMs": 1250.490776999999,
+              "rootPid": 10965,
+              "rssBytes": 305926144,
+              "cpuMs": 1370,
+              "rootRssBytes": 305926144,
+              "rootCpuMs": 1370,
+              "collectionMs": 13.635832999993,
+              "harnessRssBytes": 946913280
+            },
+            {
+              "atMs": 1500.425922999988,
+              "rootPid": 10965,
+              "rssBytes": 399380480,
+              "cpuMs": 1690,
+              "rootRssBytes": 325619712,
+              "rootCpuMs": 1610,
+              "collectionMs": 17.007509000002756,
+              "harnessRssBytes": 946769920
+            },
+            {
+              "atMs": 1750.8370719999948,
+              "rootPid": 10965,
+              "rssBytes": 349315072,
+              "cpuMs": 1850,
+              "rootRssBytes": 349315072,
+              "rootCpuMs": 1850,
+              "collectionMs": 12.044997000004514,
+              "harnessRssBytes": 946769920
+            },
+            {
+              "atMs": 2001.306740999993,
+              "rootPid": 10965,
+              "rssBytes": 373907456,
+              "cpuMs": 2190,
+              "rootRssBytes": 373915648,
+              "rootCpuMs": 2190,
+              "collectionMs": 12.825089999998454,
+              "harnessRssBytes": 946769920
+            },
+            {
+              "atMs": 2251.381607999996,
+              "rootPid": 10965,
+              "rssBytes": 407420928,
+              "cpuMs": 2370,
+              "rootRssBytes": 407420928,
+              "rootCpuMs": 2370,
+              "collectionMs": 15.15085399999225,
+              "harnessRssBytes": 946769920
+            },
+            {
+              "atMs": 2501.634732999999,
+              "rootPid": 10965,
+              "rssBytes": null,
+              "cpuMs": null,
+              "rootRssBytes": null,
+              "rootCpuMs": null,
+              "collectionMs": 14.820119999989402,
+              "harnessRssBytes": 946769920
+            },
+            {
+              "atMs": 2544.9445549999946,
+              "rootPid": 10965,
+              "rssBytes": null,
+              "cpuMs": null,
+              "rootRssBytes": null,
+              "rootCpuMs": null,
+              "collectionMs": 10.19531100000313,
+              "harnessRssBytes": 946769920
+            }
+          ],
+          "sampling": {
+            "requestedIntervalMs": 250,
+            "observedMaxGapMs": 250.46966899999825,
+            "collectionMs": 156.62537799998245,
+            "observedPeakRssBytes": 407420928,
+            "observedMaxCpuMs": 2370
+          }
+        },
+        {
+          "name": "warm-start",
+          "role": "gateway-tree",
+          "durationMs": 10490.281533000001,
+          "metrics": {
+            "cpuPercentMax": 259.39697466504805,
+            "rootCpuPercentMax": 255.76983374969103,
+            "rootRssPeakBytes": 1665282048,
+            "eventLoopMaxMs": 824.705023
+          },
+          "resources": [
+            {
+              "atMs": 0.0052980000036768615,
+              "rootPid": 10389,
+              "rssBytes": 1920552960,
+              "cpuMs": 22540,
+              "rootRssBytes": 1665282048,
+              "rootCpuMs": 21880,
+              "collectionMs": 13.256085000000894,
+              "harnessRssBytes": 950308864
+            },
+            {
+              "atMs": 264.38847499999974,
+              "rootPid": 10389,
+              "rssBytes": 1913163776,
+              "cpuMs": 23080,
+              "rootRssBytes": 1657798656,
+              "rootCpuMs": 22420,
+              "collectionMs": 28.358013999997638,
+              "harnessRssBytes": 935559168
+            },
+            {
+              "atMs": 514.8459819999989,
+              "rootPid": 10389,
+              "rssBytes": 1844649984,
+              "cpuMs": 23430,
+              "rootRssBytes": 1589288960,
+              "rootCpuMs": 22770,
+              "collectionMs": 12.477502000008826,
+              "harnessRssBytes": 935559168
+            },
+            {
+              "atMs": 764.3403400000097,
+              "rootPid": 10389,
+              "rssBytes": 1851273216,
+              "cpuMs": 23850,
+              "rootRssBytes": 1595912192,
+              "rootCpuMs": 23190,
+              "collectionMs": 16.48515699998825,
+              "harnessRssBytes": 935559168
+            },
+            {
+              "atMs": 1014.5519280000008,
+              "rootPid": 10389,
+              "rssBytes": 1855471616,
+              "cpuMs": 24310,
+              "rootRssBytes": 1600090112,
+              "rootCpuMs": 23650,
+              "collectionMs": 12.748747999998159,
+              "harnessRssBytes": 935559168
+            },
+            {
+              "atMs": 1264.466225000011,
+              "rootPid": 10389,
+              "rssBytes": 1818157056,
+              "cpuMs": 24750,
+              "rootRssBytes": 1562775552,
+              "rootCpuMs": 24090,
+              "collectionMs": 13.936850999991293,
+              "harnessRssBytes": 935559168
+            },
+            {
+              "atMs": 1514.577701000002,
+              "rootPid": 10389,
+              "rssBytes": 1783324672,
+              "cpuMs": 25190,
+              "rootRssBytes": 1527767040,
+              "rootCpuMs": 24540,
+              "collectionMs": 15.595392999995966,
+              "harnessRssBytes": 935559168
+            },
+            {
+              "atMs": 1764.7938090000098,
+              "rootPid": 10389,
+              "rssBytes": 1027059712,
+              "cpuMs": 25000,
+              "rootRssBytes": 1026011136,
+              "rootCpuMs": 24940,
+              "collectionMs": 13.989585999996052,
+              "harnessRssBytes": 935559168
+            },
+            {
+              "atMs": 2014.58331300001,
+              "rootPid": 10389,
+              "rssBytes": null,
+              "cpuMs": null,
+              "rootRssBytes": null,
+              "rootCpuMs": null,
+              "collectionMs": 10.03961399999389,
+              "harnessRssBytes": 935559168
+            },
+            {
+              "atMs": 2135.5465660000045,
+              "rootPid": 11080,
+              "rssBytes": 52887552,
+              "cpuMs": 20,
+              "rootRssBytes": 52887552,
+              "rootCpuMs": 20,
+              "collectionMs": 10.719307000006665,
+              "harnessRssBytes": 935559168
+            },
+            {
+              "atMs": 2264.754580000008,
+              "rootPid": 11080,
+              "rssBytes": 90787840,
+              "cpuMs": 170,
+              "rootRssBytes": 90800128,
+              "rootCpuMs": 170,
+              "collectionMs": 11.983036999998149,
+              "harnessRssBytes": 935559168
+            },
+            {
+              "atMs": 2514.9207380000007,
+              "rootPid": 11080,
+              "rssBytes": 144855040,
+              "cpuMs": 490,
+              "rootRssBytes": 144863232,
+              "rootCpuMs": 490,
+              "collectionMs": 14.387668000010308,
+              "harnessRssBytes": 935559168
+            },
+            {
+              "atMs": 2764.655552000011,
+              "rootPid": 11080,
+              "rssBytes": 188612608,
+              "cpuMs": 840,
+              "rootRssBytes": 188612608,
+              "rootCpuMs": 840,
+              "collectionMs": 14.065629999997327,
+              "harnessRssBytes": 935559168
+            },
+            {
+              "atMs": 3014.3924530000077,
+              "rootPid": 11080,
+              "rssBytes": 238985216,
+              "cpuMs": 1130,
+              "rootRssBytes": 239009792,
+              "rootCpuMs": 1130,
+              "collectionMs": 16.35205400000268,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 3264.5440119999985,
+              "rootPid": 11080,
+              "rssBytes": 381403136,
+              "cpuMs": 1540,
+              "rootRssBytes": 313786368,
+              "rootCpuMs": 1480,
+              "collectionMs": 11.008500000010827,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 3515.125192000007,
+              "rootPid": 11080,
+              "rssBytes": 481677312,
+              "cpuMs": 2190,
+              "rootRssBytes": 367988736,
+              "rootCpuMs": 1820,
+              "collectionMs": 16.801508000004105,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 3765.341848000011,
+              "rootPid": 11080,
+              "rssBytes": 537473024,
+              "cpuMs": 2650,
+              "rootRssBytes": 398622720,
+              "rootCpuMs": 2180,
+              "collectionMs": 11.30755599999975,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 4015.979051000002,
+              "rootPid": 11080,
+              "rssBytes": 580317184,
+              "cpuMs": 3030,
+              "rootRssBytes": 441466880,
+              "rootCpuMs": 2560,
+              "collectionMs": 13.373066000000108,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 4265.706495999999,
+              "rootPid": 11080,
+              "rssBytes": 615071744,
+              "cpuMs": 3360,
+              "rootRssBytes": 476221440,
+              "rootCpuMs": 2890,
+              "collectionMs": 14.2855860000127,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 4515.711269000007,
+              "rootPid": 11080,
+              "rssBytes": null,
+              "cpuMs": 3780,
+              "rootRssBytes": 478994432,
+              "rootCpuMs": 3020,
+              "collectionMs": 12.840417999992496,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 4766.14460900001,
+              "rootPid": 11080,
+              "rssBytes": 595030016,
+              "cpuMs": 3390,
+              "rootRssBytes": 538492928,
+              "rootCpuMs": 3360,
+              "collectionMs": 11.23866599999019,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 5015.584703,
+              "rootPid": 11080,
+              "rssBytes": 631083008,
+              "cpuMs": 3690,
+              "rootRssBytes": 574545920,
+              "rootCpuMs": 3660,
+              "collectionMs": 12.59319100000721,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 5265.936983000007,
+              "rootPid": 11080,
+              "rssBytes": 711610368,
+              "cpuMs": 4310,
+              "rootRssBytes": 655101952,
+              "rootCpuMs": 4280,
+              "collectionMs": 10.844683000002988,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 5515.242454000007,
+              "rootPid": 11080,
+              "rssBytes": 781393920,
+              "cpuMs": 4760,
+              "rootRssBytes": 724860928,
+              "rootCpuMs": 4730,
+              "collectionMs": 13.790299999993294,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 5765.522326999999,
+              "rootPid": 11080,
+              "rssBytes": 809451520,
+              "cpuMs": 5180,
+              "rootRssBytes": 752914432,
+              "rootCpuMs": 5150,
+              "collectionMs": 14.958178000000771,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 6015.942382000008,
+              "rootPid": 11080,
+              "rssBytes": 916987904,
+              "cpuMs": 5520,
+              "rootRssBytes": 757002240,
+              "rootCpuMs": 5270,
+              "collectionMs": 12.769434000001638,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 6265.229466999997,
+              "rootPid": 11080,
+              "rssBytes": 921153536,
+              "cpuMs": 5800,
+              "rootRssBytes": 761167872,
+              "rootCpuMs": 5550,
+              "collectionMs": 10.552648000011686,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 6515.684836,
+              "rootPid": 11080,
+              "rssBytes": 937615360,
+              "cpuMs": 6110,
+              "rootRssBytes": 777629696,
+              "rootCpuMs": 5860,
+              "collectionMs": 11.306209000002127,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 6765.880342999997,
+              "rootPid": 11080,
+              "rssBytes": 960679936,
+              "cpuMs": 6470,
+              "rootRssBytes": 800694272,
+              "rootCpuMs": 6220,
+              "collectionMs": 13.84981900001003,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 7015.929262999998,
+              "rootPid": 11080,
+              "rssBytes": 1015279616,
+              "cpuMs": 6910,
+              "rootRssBytes": 855281664,
+              "rootCpuMs": 6660,
+              "collectionMs": 16.080406000008225,
+              "harnessRssBytes": 897474560
+            },
+            {
+              "atMs": 7266.952753999998,
+              "rootPid": 11080,
+              "rssBytes": 1102213120,
+              "cpuMs": 7230,
+              "rootRssBytes": 863354880,
+              "rootCpuMs": 6900,
+              "collectionMs": 17.6057800000126,
+              "harnessRssBytes": 897605632
+            },
+            {
+              "atMs": 7516.309057999999,
+              "rootPid": 11080,
+              "rssBytes": 1168027648,
+              "cpuMs": 7770,
+              "rootRssBytes": 926359552,
+              "rootCpuMs": 7420,
+              "collectionMs": 13.266171000010218,
+              "harnessRssBytes": 758693888
+            },
+            {
+              "atMs": 7766.851928000004,
+              "rootPid": 11080,
+              "rssBytes": 1225723904,
+              "cpuMs": 8130,
+              "rootRssBytes": 955183104,
+              "rootCpuMs": 7650,
+              "collectionMs": 10.787265999999363,
+              "harnessRssBytes": 758693888
+            },
+            {
+              "atMs": 8016.52803300001,
+              "rootPid": 11080,
+              "rssBytes": 1257336832,
+              "cpuMs": 8590,
+              "rootRssBytes": 986791936,
+              "rootCpuMs": 8109.999999999999,
+              "collectionMs": 11.282921999998507,
+              "harnessRssBytes": 758693888
+            },
+            {
+              "atMs": 8266.307559000008,
+              "rootPid": 11080,
+              "rssBytes": 1271267328,
+              "cpuMs": 8940,
+              "rootRssBytes": 1000722432,
+              "rootCpuMs": 8460,
+              "collectionMs": 14.669729000001098,
+              "harnessRssBytes": 758693888
+            },
+            {
+              "atMs": 8517.274128999998,
+              "rootPid": 11080,
+              "rssBytes": 1307824128,
+              "cpuMs": 9400,
+              "rootRssBytes": 1037279232,
+              "rootCpuMs": 8920,
+              "collectionMs": 23.39616700001352,
+              "harnessRssBytes": 759349248
+            },
+            {
+              "atMs": 8767.848413,
+              "rootPid": 11080,
+              "rssBytes": 1378488320,
+              "cpuMs": 9790,
+              "rootRssBytes": 1107947520,
+              "rootCpuMs": 9310,
+              "collectionMs": 12.343703000005917,
+              "harnessRssBytes": 759349248
+            },
+            {
+              "atMs": 9017.361034000001,
+              "rootPid": 11080,
+              "rssBytes": 1466101760,
+              "cpuMs": 10200,
+              "rootRssBytes": 1122168832,
+              "rootCpuMs": 9630,
+              "collectionMs": 11.90373200000613,
+              "harnessRssBytes": 761315328
+            },
+            {
+              "atMs": 9267.611988999997,
+              "rootPid": 11080,
+              "rssBytes": 1532633088,
+              "cpuMs": 10760,
+              "rootRssBytes": 1188335616,
+              "rootCpuMs": 10160,
+              "collectionMs": 44.45537400001194,
+              "harnessRssBytes": 762232832
+            },
+            {
+              "atMs": 9517.490036000003,
+              "rootPid": 11080,
+              "rssBytes": 1499901952,
+              "cpuMs": 11260,
+              "rootRssBytes": 1228677120,
+              "rootCpuMs": 10740,
+              "collectionMs": 16.209140999999363,
+              "harnessRssBytes": 764329984
+            },
+            {
+              "atMs": 9767.361965000004,
+              "rootPid": 11080,
+              "rssBytes": 1627205632,
+              "cpuMs": 11930,
+              "rootRssBytes": 1268539392,
+              "rootCpuMs": 11280,
+              "collectionMs": 13.647857000003569,
+              "harnessRssBytes": 765378560
+            },
+            {
+              "atMs": 10017.586939,
+              "rootPid": 11080,
+              "rssBytes": 1646587904,
+              "cpuMs": 12450,
+              "rootRssBytes": 1374990336,
+              "rootCpuMs": 11920,
+              "collectionMs": 14.40063299999747,
+              "harnessRssBytes": 765378560
+            },
+            {
+              "atMs": 10268.132538999998,
+              "rootPid": 11080,
+              "rssBytes": 1667608576,
+              "cpuMs": 12850,
+              "rootRssBytes": 1395503104,
+              "rootCpuMs": 12300,
+              "collectionMs": 12.88310600000841,
+              "harnessRssBytes": 765509632
+            },
+            {
+              "atMs": 10478.399015000003,
+              "rootPid": 11080,
+              "rssBytes": 1686085632,
+              "cpuMs": 13150,
+              "rootRssBytes": 1413656576,
+              "rootCpuMs": 12580,
+              "collectionMs": 11.790464999998221,
+              "harnessRssBytes": 765640704
+            }
+          ],
+          "sampling": {
+            "requestedIntervalMs": 250,
+            "observedMaxGapMs": 264.38317699999607,
+            "collectionMs": 640.6368600001006,
+            "observedPeakRssBytes": 1920552960,
+            "observedMaxCpuMs": 25190
+          }
+        },
+        {
+          "name": "health-tail",
+          "role": "gateway-tree",
+          "durationMs": 1221.9575929999992,
+          "metrics": {
+            "healthP95Ms": 12.524132999998983,
+            "healthMaxMs": 106.91868699999759,
+            "cpuPercentMax": 132.1114003690198,
+            "rootCpuPercentMax": 179.4002906619688,
+            "rootRssPeakBytes": 1620049920,
+            "eventLoopMaxMs": 168.034303
+          },
+          "resources": [
+            {
+              "atMs": 0.004946999993990175,
+              "rootPid": 11080,
+              "rssBytes": 1820028928,
+              "cpuMs": 14000,
+              "rootRssBytes": 1547448320,
+              "rootCpuMs": 13430,
+              "collectionMs": 17.86828300000343,
+              "harnessRssBytes": 771710976
+            },
+            {
+              "atMs": 268.33913100000063,
+              "rootPid": 11080,
+              "rssBytes": null,
+              "cpuMs": null,
+              "rootRssBytes": 1597874176,
+              "rootCpuMs": 13850,
+              "collectionMs": 17.61023499998555,
+              "harnessRssBytes": 771842048
+            },
+            {
+              "atMs": 519.1748449999868,
+              "rootPid": 11080,
+              "rssBytes": 1986789376,
+              "cpuMs": 15170,
+              "rootRssBytes": 1610149888,
+              "rootCpuMs": 14300,
+              "collectionMs": 28.09810900001321,
+              "harnessRssBytes": 771842048
+            },
+            {
+              "atMs": 768.3871399999916,
+              "rootPid": 11080,
+              "rssBytes": 2023452672,
+              "cpuMs": 15500,
+              "rootRssBytes": 1619865600,
+              "rootCpuMs": 14460,
+              "collectionMs": 11.572795000000042,
+              "harnessRssBytes": 772104192
+            },
+            {
+              "atMs": 1018.7990029999928,
+              "rootPid": 11080,
+              "rssBytes": null,
+              "cpuMs": null,
+              "rootRssBytes": 1620004864,
+              "rootCpuMs": 14500,
+              "collectionMs": 12.398952000003192,
+              "harnessRssBytes": 772235264
+            },
+            {
+              "atMs": 1207.4105689999997,
+              "rootPid": 11080,
+              "rssBytes": 2041536512,
+              "cpuMs": 16080,
+              "rootRssBytes": 1620049920,
+              "rootCpuMs": 14520,
+              "collectionMs": 14.470816999993986,
+              "harnessRssBytes": 772235264
+            }
+          ],
+          "sampling": {
+            "requestedIntervalMs": 250,
+            "observedMaxGapMs": 268.33418400000664,
+            "collectionMs": 102.01919099999941,
+            "observedPeakRssBytes": 2041536512,
+            "observedMaxCpuMs": 16080
+          }
+        }
+      ],
+      "artifacts": [
+        "raw/gateway-performance-many-bundled-plugins/1/gateway.log",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/complete-11080.json",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/cpu-11080.cpuprofile",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/heap-11080.heapsnapshot.br",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/trace-10286.json.gz",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/trace-10341.json.gz",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/trace-10389.json.gz",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/trace-10681.json.gz",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/trace-10861.json.gz",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/trace-10965.json.gz",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/trace-11080.json.gz",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/trace-9546.json.gz",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/trace-9614.json.gz",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/trace-9685.json.gz",
+        "raw/gateway-performance-many-bundled-plugins/1/profiling/trace-9732.json.gz",
+        "raw/gateway-performance-many-bundled-plugins/1/provider-server-timings.json",
+        "raw/gateway-performance-many-bundled-plugins/1/runtime-observations.jsonl"
+      ],
+      "errors": []
+    },
+    {
+      "scenario": "agent-cold-warm-message",
+      "fixture": "mock-openai-provider",
+      "boundary": "local-cli",
+      "repeat": 1,
+      "fixtureSha256": "3d20f7a2966d74f6550525d8722def2f999fd725d7a1b783f63ebd411e751135",
+      "configSha256": "6034e8274d981feba7e97199c4df5ebc9e4207e145860bf79df697e31012bdb0",
+      "instrumentation": "cpu-heap-trace",
+      "status": "fail",
+      "cleanup": "confirmed",
+      "assertions": [],
+      "phases": [
+        {
+          "name": "cold-agent-turn",
+          "role": "agent-cli-tree",
+          "durationMs": 33278.188223000005,
+          "metrics": {
+            "cpuPercentMax": 252.38562049432494,
+            "rootCpuPercentMax": 252.38562049432494,
+            "rootRssPeakBytes": 1675800576
+          },
+          "resources": [
+            {
+              "atMs": 129.38422700000228,
+              "rootPid": 12385,
+              "rssBytes": 51200000,
+              "cpuMs": 10,
+              "rootRssBytes": 51273728,
+              "rootCpuMs": 10,
+              "collectionMs": 11.913270999997621,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 249.69876500000828,
+              "rootPid": 12385,
+              "rssBytes": 87052288,
+              "cpuMs": 160,
+              "rootRssBytes": 87052288,
+              "rootCpuMs": 160,
+              "collectionMs": 12.726170000009006,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 500.36637500001234,
+              "rootPid": 12385,
+              "rssBytes": 141086720,
+              "cpuMs": 470,
+              "rootRssBytes": 141127680,
+              "rootCpuMs": 470,
+              "collectionMs": 12.150462999998126,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 749.6738250000053,
+              "rootPid": 12385,
+              "rssBytes": 202113024,
+              "cpuMs": 850,
+              "rootRssBytes": 202113024,
+              "rootCpuMs": 850,
+              "collectionMs": 14.975365000020247,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 1000.3854879999999,
+              "rootPid": 12385,
+              "rssBytes": 245731328,
+              "cpuMs": 1150,
+              "rootRssBytes": 245735424,
+              "rootCpuMs": 1150,
+              "collectionMs": 12.820962000027066,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 1249.7733880000014,
+              "rootPid": 12385,
+              "rssBytes": 330432512,
+              "cpuMs": 1500,
+              "rootRssBytes": 330452992,
+              "rootCpuMs": 1500,
+              "collectionMs": 12.911170000006678,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 1499.9220370000112,
+              "rootPid": 12385,
+              "rssBytes": 360763392,
+              "cpuMs": 1840,
+              "rootRssBytes": 360763392,
+              "rootCpuMs": 1840,
+              "collectionMs": 16.09532500000205,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 1750.0356030000257,
+              "rootPid": 12385,
+              "rssBytes": 394883072,
+              "cpuMs": 2210,
+              "rootRssBytes": 394907648,
+              "rootCpuMs": 2210,
+              "collectionMs": 15.053412999986904,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 2000.052502000006,
+              "rootPid": 12385,
+              "rssBytes": 428056576,
+              "cpuMs": 2520,
+              "rootRssBytes": 428056576,
+              "rootCpuMs": 2520,
+              "collectionMs": 11.981925000000047,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 2250.2594880000106,
+              "rootPid": 12385,
+              "rssBytes": 457195520,
+              "cpuMs": 2830,
+              "rootRssBytes": 457195520,
+              "rootCpuMs": 2830,
+              "collectionMs": 14.48825600001146,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 2499.935174000013,
+              "rootPid": 12385,
+              "rssBytes": 481251328,
+              "cpuMs": 3160,
+              "rootRssBytes": 481251328,
+              "rootCpuMs": 3160,
+              "collectionMs": 12.580378999991808,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 2750.366385000001,
+              "rootPid": 12385,
+              "rssBytes": 532025344,
+              "cpuMs": 3720,
+              "rootRssBytes": 532025344,
+              "rootCpuMs": 3720,
+              "collectionMs": 12.66783600000781,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 2999.965741000022,
+              "rootPid": 12385,
+              "rssBytes": 539058176,
+              "cpuMs": 4059.9999999999995,
+              "rootRssBytes": 539058176,
+              "rootCpuMs": 4059.9999999999995,
+              "collectionMs": 12.212786999996752,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 3249.65824400002,
+              "rootPid": 12385,
+              "rssBytes": 559120384,
+              "cpuMs": 4370,
+              "rootRssBytes": 559120384,
+              "rootCpuMs": 4370,
+              "collectionMs": 16.133884999988368,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 3500.4334470000176,
+              "rootPid": 12385,
+              "rssBytes": 579219456,
+              "cpuMs": 4760,
+              "rootRssBytes": 579219456,
+              "rootCpuMs": 4760,
+              "collectionMs": 15.871370000008028,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 3750.47183200001,
+              "rootPid": 12385,
+              "rssBytes": 666505216,
+              "cpuMs": 5190,
+              "rootRssBytes": 602624000,
+              "rootCpuMs": 5160,
+              "collectionMs": 27.701356000005035,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 4001.30250000002,
+              "rootPid": 12385,
+              "rssBytes": 737177600,
+              "cpuMs": 5360,
+              "rootRssBytes": 602697728,
+              "rootCpuMs": 5230,
+              "collectionMs": 13.265607000008458,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 4250.633364000008,
+              "rootPid": 12385,
+              "rssBytes": 854573056,
+              "cpuMs": 5690,
+              "rootRssBytes": 603049984,
+              "rootCpuMs": 5260,
+              "collectionMs": 11.240737000014633,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 4501.478960000008,
+              "rootPid": 12385,
+              "rssBytes": 757805056,
+              "cpuMs": 5560,
+              "rootRssBytes": 603295744,
+              "rootCpuMs": 5300,
+              "collectionMs": 15.091557000007015,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 4751.893688000011,
+              "rootPid": 12385,
+              "rssBytes": 770760704,
+              "cpuMs": 5950,
+              "rootRssBytes": 616251392,
+              "rootCpuMs": 5690,
+              "collectionMs": 12.000658000004478,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 5001.717785000015,
+              "rootPid": 12385,
+              "rssBytes": 824422400,
+              "cpuMs": 6420,
+              "rootRssBytes": 669872128,
+              "rootCpuMs": 6160,
+              "collectionMs": 12.870353000005707,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 5252.069160000014,
+              "rootPid": 12385,
+              "rssBytes": 897400832,
+              "cpuMs": 6990,
+              "rootRssBytes": 742825984,
+              "rootCpuMs": 6730,
+              "collectionMs": 13.610251000005519,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 5501.987417000026,
+              "rootPid": 12385,
+              "rssBytes": 959741952,
+              "cpuMs": 7390,
+              "rootRssBytes": 805167104,
+              "rootCpuMs": 7130,
+              "collectionMs": 22.96105099999113,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 5752.087334000011,
+              "rootPid": 12385,
+              "rssBytes": 958971904,
+              "cpuMs": 7690,
+              "rootRssBytes": 804388864,
+              "rootCpuMs": 7430,
+              "collectionMs": 12.333706000004895,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 6001.990152000013,
+              "rootPid": 12385,
+              "rssBytes": 984174592,
+              "cpuMs": 7970,
+              "rootRssBytes": 829591552,
+              "rootCpuMs": 7710,
+              "collectionMs": 12.231815000006463,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 6251.807808000012,
+              "rootPid": 12385,
+              "rssBytes": 1014435840,
+              "cpuMs": 8300,
+              "rootRssBytes": 859992064,
+              "rootCpuMs": 8039.999999999999,
+              "collectionMs": 14.926078999997117,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 6501.660095000028,
+              "rootPid": 12385,
+              "rssBytes": 1050996736,
+              "cpuMs": 8630,
+              "rootRssBytes": 896413696,
+              "rootCpuMs": 8370,
+              "collectionMs": 12.306453999975929,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 6751.923336000007,
+              "rootPid": 12385,
+              "rssBytes": 1071005696,
+              "cpuMs": 8960,
+              "rootRssBytes": 916422656,
+              "rootCpuMs": 8700,
+              "collectionMs": 12.972422000020742,
+              "harnessRssBytes": 791449600
+            },
+            {
+              "atMs": 7001.664296000003,
+              "rootPid": 12385,
+              "rssBytes": 1101250560,
+              "cpuMs": 9240,
+              "rootRssBytes": 943620096,
+              "rootCpuMs": 8980,
+              "collectionMs": 13.524153000005754,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 7252.264912000013,
+              "rootPid": 12385,
+              "rssBytes": 965623808,
+              "cpuMs": 9370,
+              "rootRssBytes": 909021184,
+              "rootCpuMs": 9330,
+              "collectionMs": 13.628792000003159,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 7501.899801000021,
+              "rootPid": 12385,
+              "rssBytes": 782069760,
+              "cpuMs": 10130,
+              "rootRssBytes": 725467136,
+              "rootCpuMs": 10090,
+              "collectionMs": 18.003682999988087,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 7751.5009610000125,
+              "rootPid": 12385,
+              "rssBytes": 956497920,
+              "cpuMs": 10630,
+              "rootRssBytes": 899964928,
+              "rootCpuMs": 10590,
+              "collectionMs": 10.683875999995507,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 8001.740497000021,
+              "rootPid": 12385,
+              "rssBytes": 1060225024,
+              "cpuMs": 10880,
+              "rootRssBytes": 1003630592,
+              "rootCpuMs": 10840,
+              "collectionMs": 12.378981999994721,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 8251.843575000006,
+              "rootPid": 12385,
+              "rssBytes": 1121677312,
+              "cpuMs": 11130,
+              "rootRssBytes": 1065086976,
+              "rootCpuMs": 11090,
+              "collectionMs": 12.046319999994012,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 8502.135893000028,
+              "rootPid": 12385,
+              "rssBytes": 1220026368,
+              "cpuMs": 11390,
+              "rootRssBytes": 1163436032,
+              "rootCpuMs": 11350,
+              "collectionMs": 14.772724999987986,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 8752.15084300001,
+              "rootPid": 12385,
+              "rssBytes": 1277673472,
+              "cpuMs": 11630,
+              "rootRssBytes": 1221079040,
+              "rootCpuMs": 11600,
+              "collectionMs": 12.343721999990521,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 9002.139223000006,
+              "rootPid": 12385,
+              "rssBytes": 1337577472,
+              "cpuMs": 11880,
+              "rootRssBytes": 1280995328,
+              "rootCpuMs": 11840,
+              "collectionMs": 15.539979000022868,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 9252.151692000014,
+              "rootPid": 12385,
+              "rssBytes": 1522139136,
+              "cpuMs": 12140,
+              "rootRssBytes": 1465536512,
+              "rootCpuMs": 12100,
+              "collectionMs": 16.593679999990854,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 9502.114211000007,
+              "rootPid": 12385,
+              "rssBytes": 1524555776,
+              "cpuMs": 12380,
+              "rootRssBytes": 1467965440,
+              "rootCpuMs": 12340,
+              "collectionMs": 14.92848000000231,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 9752.083965000027,
+              "rootPid": 12385,
+              "rssBytes": 1589800960,
+              "cpuMs": 12620,
+              "rootRssBytes": 1533198336,
+              "rootCpuMs": 12580,
+              "collectionMs": 13.108149999985471,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 10002.221820000006,
+              "rootPid": 12385,
+              "rssBytes": 1732403200,
+              "cpuMs": 12870,
+              "rootRssBytes": 1675800576,
+              "rootCpuMs": 12830,
+              "collectionMs": 12.347404000000097,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 10251.753341000003,
+              "rootPid": 12385,
+              "rssBytes": 1636290560,
+              "cpuMs": 13160,
+              "rootRssBytes": 1579687936,
+              "rootCpuMs": 13120,
+              "collectionMs": 12.192303000018,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 10501.91698400001,
+              "rootPid": 12385,
+              "rssBytes": 1648873472,
+              "cpuMs": 13410,
+              "rootRssBytes": 1592270848,
+              "rootCpuMs": 13370,
+              "collectionMs": 12.401753000012832,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 10752.512771000009,
+              "rootPid": 12385,
+              "rssBytes": 1648873472,
+              "cpuMs": 13660,
+              "rootRssBytes": 1592270848,
+              "rootCpuMs": 13620,
+              "collectionMs": 12.178593000018736,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 11002.967202,
+              "rootPid": 12385,
+              "rssBytes": 1582415872,
+              "cpuMs": 13910,
+              "rootRssBytes": 1525817344,
+              "rootCpuMs": 13870,
+              "collectionMs": 12.731440000003204,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 11252.74610400002,
+              "rootPid": 12385,
+              "rssBytes": 1633087488,
+              "cpuMs": 14470,
+              "rootRssBytes": 1576484864,
+              "rootCpuMs": 14430,
+              "collectionMs": 12.761070000007749,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 11503.475797000021,
+              "rootPid": 12385,
+              "rssBytes": 1640366080,
+              "cpuMs": 15010,
+              "rootRssBytes": 1583763456,
+              "rootCpuMs": 14970,
+              "collectionMs": 12.563383999979123,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 11754.066794000013,
+              "rootPid": 12385,
+              "rssBytes": 1640402944,
+              "cpuMs": 15280,
+              "rootRssBytes": 1583792128,
+              "rootCpuMs": 15240,
+              "collectionMs": 14.894474000000628,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 12004.237601,
+              "rootPid": 12385,
+              "rssBytes": 1630134272,
+              "cpuMs": 15580,
+              "rootRssBytes": 1573523456,
+              "rootCpuMs": 15540,
+              "collectionMs": 15.182744000019738,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 12254.200129000004,
+              "rootPid": 12385,
+              "rssBytes": 1602551808,
+              "cpuMs": 16160.000000000002,
+              "rootRssBytes": 1545940992,
+              "rootCpuMs": 16120.000000000002,
+              "collectionMs": 17.59244400000898,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 12504.04207700002,
+              "rootPid": 12385,
+              "rssBytes": 1612247040,
+              "cpuMs": 16440,
+              "rootRssBytes": 1555636224,
+              "rootCpuMs": 16400,
+              "collectionMs": 15.170122999988962,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 12758.478986000002,
+              "rootPid": 12385,
+              "rssBytes": 1612619776,
+              "cpuMs": 16810,
+              "rootRssBytes": 1556008960,
+              "rootCpuMs": 16770,
+              "collectionMs": 32.154160000005504,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 13009.304394000006,
+              "rootPid": 12385,
+              "rssBytes": 1612623872,
+              "cpuMs": 17220,
+              "rootRssBytes": 1556013056,
+              "rootCpuMs": 17180,
+              "collectionMs": 11.3375459999952,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 13258.614339000022,
+              "rootPid": 12385,
+              "rssBytes": 1612857344,
+              "cpuMs": 17520,
+              "rootRssBytes": 1556246528,
+              "rootCpuMs": 17480,
+              "collectionMs": 17.13130499998806,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 13508.530477000022,
+              "rootPid": 12385,
+              "rssBytes": 1612873728,
+              "cpuMs": 17990,
+              "rootRssBytes": 1556262912,
+              "rootCpuMs": 17950,
+              "collectionMs": 14.685392999992473,
+              "harnessRssBytes": 791842816
+            },
+            {
+              "atMs": 13758.870935000014,
+              "rootPid": 12385,
+              "rssBytes": 1612873728,
+              "cpuMs": 18260,
+              "rootRssBytes": 1556262912,
+              "rootCpuMs": 18220,
+              "collectionMs": 13.806752000004053,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 14008.983819000016,
+              "rootPid": 12385,
+              "rssBytes": 1613185024,
+              "cpuMs": 18530,
+              "rootRssBytes": 1556574208,
+              "rootCpuMs": 18490,
+              "collectionMs": 15.94220600000699,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 14259.046552000014,
+              "rootPid": 12385,
+              "rssBytes": 1613185024,
+              "cpuMs": 19020,
+              "rootRssBytes": 1556574208,
+              "rootCpuMs": 18980,
+              "collectionMs": 12.754245999996783,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 14508.676698000025,
+              "rootPid": 12385,
+              "rssBytes": 1613189120,
+              "cpuMs": 19280,
+              "rootRssBytes": 1556578304,
+              "rootCpuMs": 19240,
+              "collectionMs": 12.478934999991907,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 14758.584391000011,
+              "rootPid": 12385,
+              "rssBytes": 1613234176,
+              "cpuMs": 19780,
+              "rootRssBytes": 1556623360,
+              "rootCpuMs": 19740,
+              "collectionMs": 18.474470999994082,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 15008.582580000017,
+              "rootPid": 12385,
+              "rssBytes": 1613234176,
+              "cpuMs": 20070,
+              "rootRssBytes": 1556623360,
+              "rootCpuMs": 20030,
+              "collectionMs": 12.130866999999853,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 15259.088474000018,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 20290,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 20250,
+              "collectionMs": 19.156102999986615,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 15508.613697000023,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 20540,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 20500,
+              "collectionMs": 18.659570999996504,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 15758.827194000012,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 20790,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 20750,
+              "collectionMs": 19.60008599999128,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 16009.412293000001,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21020,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 20980,
+              "collectionMs": 13.230153000011342,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 16258.796764000028,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21130,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21090,
+              "collectionMs": 18.06950599999982,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 16508.812326000014,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21220,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21180,
+              "collectionMs": 13.58699899999192,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 16759.320194,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21240,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21200,
+              "collectionMs": 13.043482000008225,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 17009.06638200002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21270,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21230,
+              "collectionMs": 19.45865699998103,
+              "harnessRssBytes": 791707648
+            },
+            {
+              "atMs": 17259.37770500002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21290,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21250,
+              "collectionMs": 12.295014000002993,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 17509.38004000002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21310,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21270,
+              "collectionMs": 13.223698999994667,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 17759.473698000016,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21320,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21280,
+              "collectionMs": 12.623397999996087,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 18010.27637400001,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21340,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21300,
+              "collectionMs": 13.776805000001332,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 18260.19866200001,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21380,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21340,
+              "collectionMs": 13.941319000005024,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 18510.094440000015,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21410,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21370,
+              "collectionMs": 13.759106000012252,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 18759.925091000012,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21430,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21390,
+              "collectionMs": 12.64977399999043,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 19010.066750000027,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21440,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21400,
+              "collectionMs": 12.716198999987682,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 19260.13524100001,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21460,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21420,
+              "collectionMs": 12.708268000016687,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 19510.267073000025,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21480,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21440,
+              "collectionMs": 12.869817999977386,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 19760.005562000006,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21500,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21460,
+              "collectionMs": 13.745293000014499,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 20009.87940200002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21530,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21490,
+              "collectionMs": 13.748726999998325,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 20260.039481000014,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21540,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21500,
+              "collectionMs": 12.508857999986503,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 20510.40668700001,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21560,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21520,
+              "collectionMs": 11.979007999994792,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 20759.53287300002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21590,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21550,
+              "collectionMs": 13.368789000000106,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 21009.932857000007,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21600,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21560,
+              "collectionMs": 13.169541000010213,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 21260.04489000002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21620,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21580,
+              "collectionMs": 13.171039000008022,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 21510.155034000025,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21640,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21600,
+              "collectionMs": 13.565550999977859,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 21760.136034000025,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21660,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21620,
+              "collectionMs": 13.143167999980506,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 22009.94236700001,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21680,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21640,
+              "collectionMs": 13.529424000007566,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 22260.185356,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21700,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21660,
+              "collectionMs": 11.704965000011725,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 22510.071975000028,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21710,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21670,
+              "collectionMs": 12.531426999979885,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 22759.85308,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21730,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21690,
+              "collectionMs": 12.95695400002296,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 23009.865071000007,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21750,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21710,
+              "collectionMs": 13.415586000017356,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 23260.01146900002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21790,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21750,
+              "collectionMs": 14.274035999987973,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 23509.90272100002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21830,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21790,
+              "collectionMs": 12.644334999989951,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 23760.271458000003,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21860,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21820,
+              "collectionMs": 12.724122000014177,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 24009.92883800002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21900,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21860,
+              "collectionMs": 13.354900999984238,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 24260.357467000023,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21950,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21910,
+              "collectionMs": 12.208141999988584,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 24510.396969000023,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21970,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21930,
+              "collectionMs": 12.465789999987464,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 24760.45560800002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 21990,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21950,
+              "collectionMs": 13.245108999981312,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 25009.946823000006,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22010,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21970,
+              "collectionMs": 13.214567000017269,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 25260.36634800001,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22030,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 21990,
+              "collectionMs": 15.355836000002455,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 25510.160049000027,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22050,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22010,
+              "collectionMs": 11.200433999998495,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 25760.019462000026,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22070,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22030,
+              "collectionMs": 11.708283999993,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 26010.249141000008,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22090,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22050,
+              "collectionMs": 10.386364000005415,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 26259.818006000016,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22100,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22060,
+              "collectionMs": 12.598816000012448,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 26510.16873200002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22130,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22090,
+              "collectionMs": 13.301909000001615,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 26759.826518000016,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22160,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22120,
+              "collectionMs": 13.072589999996126,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 27010.412398000015,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22170,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22130,
+              "collectionMs": 13.983787000004668,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 27259.86208100003,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 13.306921999988845,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 27509.852342000027,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 12.986506999994162,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 27760.06727,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 12.792883000016445,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 28009.912184000015,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 14.947685999999521,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 28259.71331600001,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 11.40876500000013,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 28509.844218000013,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 10.763700999988941,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 28759.837015000026,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 11.25207399998908,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 29009.156735000026,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 15.066223000001628,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 29260.374185000022,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 11.217401999980211,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 29509.82583800002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 9.43391399999382,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 29760.313014000014,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 11.798581999988528,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 30010.341614000004,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 11.016438999999082,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 30260.480702,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 12.337379000004148,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 30511.021568000026,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 10.851926000003004,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 30761.37993700002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 12.568685000005644,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 31011.370279000024,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 12.767059999983758,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 31261.465465000016,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 12.50956999999471,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 31511.893756000005,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 9.488461000000825,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 31761.768322000018,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 10.465391000005184,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 32011.874184000015,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 10.780629999993835,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 32261.75611800002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 13.0943949999928,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 32511.869504000002,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 10.27871199999936,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 32761.995710000017,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 9.932098999997834,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 33012.084942000016,
+              "rootPid": 12385,
+              "rssBytes": 1602760704,
+              "cpuMs": 22190,
+              "rootRssBytes": 1546149888,
+              "rootCpuMs": 22150,
+              "collectionMs": 12.405270999995992,
+              "harnessRssBytes": 791838720
+            },
+            {
+              "atMs": 33265.792289000005,
+              "rootPid": 12385,
+              "rssBytes": null,
+              "cpuMs": null,
+              "rootRssBytes": null,
+              "rootCpuMs": null,
+              "collectionMs": 12.301539000007324,
+              "harnessRssBytes": 793542656
+            }
+          ],
+          "sampling": {
+            "requestedIntervalMs": 250,
+            "observedMaxGapMs": 254.43690899998182,
+            "collectionMs": 1825.976302999945,
+            "observedPeakRssBytes": 1732403200,
+            "observedMaxCpuMs": 22190
+          }
+        }
+      ],
+      "artifacts": [
+        "raw/agent-cold-warm-message-mock-openai-provider/1/profiling/cpu-12385.cpuprofile",
+        "raw/agent-cold-warm-message-mock-openai-provider/1/profiling/heap-12385.heapsnapshot.br.partial",
+        "raw/agent-cold-warm-message-mock-openai-provider/1/profiling/heap-12385.heapsnapshot.partial",
+        "raw/agent-cold-warm-message-mock-openai-provider/1/profiling/trace-11801.json.gz",
+        "raw/agent-cold-warm-message-mock-openai-provider/1/profiling/trace-11869.json.gz",
+        "raw/agent-cold-warm-message-mock-openai-provider/1/profiling/trace-11941.json.gz",
+        "raw/agent-cold-warm-message-mock-openai-provider/1/profiling/trace-11988.json.gz",
+        "raw/agent-cold-warm-message-mock-openai-provider/1/profiling/trace-12385.json.gz",
+        "raw/agent-cold-warm-message-mock-openai-provider/1/provider-client-timings.jsonl",
+        "raw/agent-cold-warm-message-mock-openai-provider/1/provider-server-timings.json",
+        "raw/agent-cold-warm-message-mock-openai-provider/1/runtime-observations.jsonl"
+      ],
+      "errors": [
+        "OpenClaw CLI exited 1: openclaw: SECURITY WARNING: Node.js 24.22.1 is below the recommended security patch level: it lacks the December 9, 2026 Node.js security fixes. Upgrade to Node 24.24.0+ on the 24.x line or Node 26.15.1+. Restart all affected Node.js processes after upgrading.\n2026-12-25T05:26:50.261+00:00 [state/agent-db] agent database integrity gate for qa: reason=no-proof, mode=deferred, outcome=pending, elapsedMs=26\n[agents/agent-command] [agent] run fc497fb0-fde9-443c-bd70-3e4f5d540a38 ended with stopReason=stop\n[trajectory] retention for agent qa: deferred: Error: Database maintenance resource admission is closed; deleted 0 runs (0 logical bytes)\n2026-12-25T05:26:52.495+00:00 [state/agent-db] agent database clean-close receipt: clean; agent=qa\n\ncandidate process terminated by signal SIGSEGV\n{\n  \"payloads\": [\n    {\n      \"text\": \"QA_PERFORMANCE_OK\",\n      \"mediaUrl\": null\n    }\n  ],\n  \"meta\": {\n    \"durationMs\": 1204,\n    \"agentMeta\": {\n      \"sessionId\": \"qa-performance-e7f8f70a-65d3-41\n… output omitted …    \"truncated\": true\n      }\n    },\n    \"finalPromptText\": \"Reply exactly `QA_PERFORMANCE_OK`\",\n    \"finalAssistantVisibleText\": \"QA_PERFORMANCE_OK\",\n    \"finalAssistantRawText\": \"QA_PERFORMANCE_OK\",\n    \"replayInvalid\": false,\n    \"livenessState\": \"working\",\n    \"stopReason\": \"stop\",\n    \"completion\": {\n      \"stopReason\": \"stop\",\n      \"finishReason\": \"stop\"\n    },\n    \"terminalReply\": {\n      \"disposition\": \"visible\",\n      \"text\": \"QA_PERFORMANCE_OK\"\n    },\n    \"terminalReplyExpectation\": \"result-required\",\n    \"executionTrace\": {\n      \"winnerProvider\": \"mock-openai\",\n      \"winnerModel\": \"gpt-5.6-luna\",\n      \"attempts\": [\n        {\n          \"provider\": \"mock-openai\",\n          \"model\": \"gpt-5.6-luna\",\n          \"result\": \"success\",\n          \"stage\": \"assistant\"\n        }\n      ],\n      \"fallbackUsed\": false,\n      \"runner\": \"embedded\"\n    },\n    \"requestShaping\": {\n      \"authMode\": \"auth-profile\",\n      \"thinking\": \"off\"\n    },\n    \"finalAssistantMessageRawText\": \"QA_PERFORMANCE_OK\"\n  }\n}\n",
+        "missing diagnostic artifact .heapsnapshot.br",
+        "missing measurement agent-cold-warm-message:mock-openai-provider#1/cold-agent-turn/eventLoopMaxMs",
+        "missing measurement agent-cold-warm-message:mock-openai-provider#1/cold-agent-turn/preProviderMs",
+        "missing measurement agent-cold-warm-message:mock-openai-provider#1/cold-agent-turn/providerMs",
+        "missing measurement agent-cold-warm-message:mock-openai-provider#1/cold-agent-turn/postProviderMs",
+        "missing measurement agent-cold-warm-message:mock-openai-provider#1/cold-agent-turn/providerRequestCount",
+        "no provider request agent-cold-warm-message:mock-openai-provider#1/cold-agent-turn",
+        "missing phase agent-cold-warm-message:mock-openai-provider#1/warm-agent-turn",
+        "missing phase agent-cold-warm-message:mock-openai-provider#1/status"
+      ]
+    }
+  ],
+  "correctness": {
+    "status": "fail",
+    "reasons": [
+      "failed sample or cleanup agent-cold-warm-message:mock-openai-provider#1",
+      "correctness assertion failed agent-cold-warm-message:mock-openai-provider#1",
+      "missing diagnostic artifact agent-cold-warm-message:mock-openai-provider#1/.heapsnapshot.br",
+      "missing measurement agent-cold-warm-message:mock-openai-provider#1/cold-agent-turn/eventLoopMaxMs",
+      "missing measurement agent-cold-warm-message:mock-openai-provider#1/cold-agent-turn/preProviderMs",
+      "missing measurement agent-cold-warm-message:mock-openai-provider#1/cold-agent-turn/providerMs",
+      "missing measurement agent-cold-warm-message:mock-openai-provider#1/cold-agent-turn/postProviderMs",
+      "missing measurement agent-cold-warm-message:mock-openai-provider#1/cold-agent-turn/providerRequestCount",
+      "no provider request agent-cold-warm-message:mock-openai-provider#1/cold-agent-turn",
+      "missing phase agent-cold-warm-message:mock-openai-provider#1/warm-agent-turn",
+      "missing phase agent-cold-warm-message:mock-openai-provider#1/status"
+    ]
+  },
+  "regression": {
+    "status": "not-evaluated",
+    "reasons": []
+  },
+  "status": "fail",
+  "gate": false,
+  "errors": []
+}
