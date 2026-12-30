@@ -1,0 +1,287 @@
+{
+  "scenarios": [
+    {
+      "name": "Channel baseline conversation",
+      "status": "pass",
+      "steps": [
+        {
+          "name": "ignores unmentioned channel chatter",
+          "status": "pass"
+        },
+        {
+          "name": "replies when mentioned in channel",
+          "status": "pass",
+          "details": "QA-CHANNEL-BASELINE-OK"
+        }
+      ],
+      "evidenceOccurrenceId": "d8c1dac4-c09e-49b2-93fa-6794d2afa58e"
+    }
+  ],
+  "counts": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "metrics": {
+    "wallMs": 30884,
+    "gatewayProcessCpuMs": 18000,
+    "gatewayCpuCoreRatio": 0.583,
+    "gatewayProcessRssStartBytes": 1785860096,
+    "gatewayProcessRssEndBytes": 2385010688,
+    "gatewayProcessRssSamples": [
+      {
+        "label": "suite-start",
+        "at": "2026-12-30T05:43:37.173Z",
+        "gatewayProcessRssBytes": 1785860096
+      },
+      {
+        "label": "scenario:channel-chat-baseline:start",
+        "at": "2026-12-30T05:43:37.195Z",
+        "gatewayProcessRssBytes": 1790615552
+      },
+      {
+        "label": "scenario:channel-chat-baseline:finish",
+        "at": "2026-12-30T05:43:44.410Z",
+        "gatewayProcessRssBytes": 2565595136
+      },
+      {
+        "label": "suite-finish",
+        "at": "2026-12-30T05:43:44.445Z",
+        "gatewayProcessRssBytes": 2385010688
+      }
+    ],
+    "gatewayProcessRssDeltaBytes": 599150592,
+    "gatewayProcessRssPeakBytes": 2565595136,
+    "gatewayProcessRssPeakDeltaBytes": 779735040
+  },
+  "evidence": {
+    "kind": "openclaw.qa.evidence-summary",
+    "schemaVersion": 3,
+    "generatedAt": "2026-12-30T05:43:45.924Z",
+    "evidenceMode": "full",
+    "entries": [
+      {
+        "test": {
+          "kind": "qa-scenario",
+          "id": "channel-chat-baseline",
+          "title": "Channel baseline conversation",
+          "source": {
+            "path": "qa/scenarios/channels/channel-chat-baseline.yaml"
+          }
+        },
+        "coverage": [
+          {
+            "id": "channels.mention-gating",
+            "role": "primary"
+          },
+          {
+            "id": "channels.mention-required-qa-channel",
+            "role": "secondary"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "docs",
+            "path": "docs/channels/group-messages.md"
+          },
+          {
+            "kind": "docs",
+            "path": "contributing/channels/qa-channel.md"
+          },
+          {
+            "kind": "code",
+            "path": "extensions/qa-channel/src/inbound.ts"
+          },
+          {
+            "kind": "code",
+            "path": "extensions/qa-lab/src/bus-state.ts"
+          }
+        ],
+        "execution": {
+          "runner": "host",
+          "environment": {
+            "ref": "f82d502e4a5362568bf4cd733671b6931554fd46",
+            "os": "linux",
+            "nodeVersion": "v24.22.1"
+          },
+          "provider": {
+            "id": "openai",
+            "live": false,
+            "model": {
+              "name": "gpt-5.6-luna",
+              "ref": "mock-openai/gpt-5.6-luna"
+            },
+            "fixture": "mock-openai"
+          },
+          "channel": {
+            "id": "qa-channel",
+            "live": false
+          },
+          "packageSource": {
+            "kind": "source-checkout"
+          },
+          "artifacts": [
+            {
+              "kind": "scenario-observation",
+              "path": "artifacts/occurrences/d8c1dac4-c09e-49b2-93fa-6794d2afa58e.json",
+              "source": "qa-suite"
+            },
+            {
+              "kind": "summary",
+              "path": "qa-suite-summary.json",
+              "source": "qa-suite"
+            },
+            {
+              "kind": "report",
+              "path": "qa-suite-report.md",
+              "source": "qa-suite"
+            }
+          ]
+        },
+        "result": {
+          "status": "pass"
+        },
+        "binding": {
+          "occurrenceId": "d8c1dac4-c09e-49b2-93fa-6794d2afa58e",
+          "assertionId": null,
+          "receiptId": "d8c1dac4-c09e-49b2-93fa-6794d2afa58e:runtime"
+        },
+        "effective": true
+      }
+    ],
+    "occurrences": [
+      {
+        "id": "a88fbac9-b70b-427e-b019-5d1157918820",
+        "parentCell": {
+          "scenarioId": "channel-chat-baseline",
+          "executionKind": "flow",
+          "channel": "qa-channel"
+        },
+        "scenario": {
+          "kind": "instance",
+          "resultOccurrenceId": "d8c1dac4-c09e-49b2-93fa-6794d2afa58e"
+        },
+        "retryOf": null,
+        "terminalStatus": null,
+        "assertions": null,
+        "launch": {
+          "source": {
+            "ref": "f82d502e4a5362568bf4cd733671b6931554fd46",
+            "integrity": "git:f82d502e4a5362568bf4cd733671b6931554fd46"
+          },
+          "runtime": {
+            "id": "node",
+            "version": "v24.22.1"
+          },
+          "package": null,
+          "protocol": null,
+          "accountRef": null,
+          "proofClass": null
+        },
+        "receipts": []
+      },
+      {
+        "id": "d8c1dac4-c09e-49b2-93fa-6794d2afa58e",
+        "parentCell": {
+          "scenarioId": "channel-chat-baseline",
+          "executionKind": "flow",
+          "channel": "qa-channel"
+        },
+        "scenario": {
+          "kind": "observation",
+          "instanceOccurrenceId": "a88fbac9-b70b-427e-b019-5d1157918820"
+        },
+        "retryOf": null,
+        "terminalStatus": "pass",
+        "assertions": null,
+        "launch": {
+          "source": {
+            "ref": "f82d502e4a5362568bf4cd733671b6931554fd46",
+            "integrity": "git:f82d502e4a5362568bf4cd733671b6931554fd46"
+          },
+          "runtime": {
+            "id": "node",
+            "version": "v24.22.1"
+          },
+          "package": null,
+          "protocol": null,
+          "accountRef": null,
+          "proofClass": null
+        },
+        "receipts": [
+          {
+            "id": "d8c1dac4-c09e-49b2-93fa-6794d2afa58e:prepared",
+            "phase": "prepared",
+            "identity": {
+              "source": {
+                "ref": "f82d502e4a5362568bf4cd733671b6931554fd46",
+                "integrity": "git:f82d502e4a5362568bf4cd733671b6931554fd46"
+              },
+              "runtime": {
+                "id": "node",
+                "version": "v24.22.1"
+              },
+              "package": null,
+              "protocol": null,
+              "accountRef": null,
+              "proofClass": null
+            },
+            "artifact": {
+              "kind": "scenario-observation",
+              "path": "artifacts/occurrences/d8c1dac4-c09e-49b2-93fa-6794d2afa58e.json",
+              "source": "qa-suite",
+              "sha256": "ced0d10170b7e74bcbaed9abff3657ac57cf960c7743c24b9b58e168bc708434"
+            }
+          },
+          {
+            "id": "d8c1dac4-c09e-49b2-93fa-6794d2afa58e:runtime",
+            "phase": "runtime",
+            "identity": {
+              "source": {
+                "ref": null,
+                "integrity": null
+              },
+              "runtime": {
+                "id": "openclaw",
+                "version": "2026.12.23"
+              },
+              "package": null,
+              "protocol": "gateway:4",
+              "accountRef": null,
+              "proofClass": null
+            },
+            "artifact": {
+              "kind": "scenario-observation",
+              "path": "artifacts/occurrences/d8c1dac4-c09e-49b2-93fa-6794d2afa58e.json",
+              "source": "qa-suite",
+              "sha256": "ced0d10170b7e74bcbaed9abff3657ac57cf960c7743c24b9b58e168bc708434"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "run": {
+    "status": "completed",
+    "startedAt": "2026-12-30T05:43:13.527Z",
+    "finishedAt": "2026-12-30T05:43:45.924Z",
+    "providerMode": "mock-openai",
+    "primaryModel": "mock-openai/gpt-5.6-luna",
+    "primaryProvider": "mock-openai",
+    "primaryModelName": "gpt-5.6-luna",
+    "alternateModel": "mock-openai/gpt-5.6-luna-alt",
+    "alternateProvider": "mock-openai",
+    "alternateModelName": "gpt-5.6-luna-alt",
+    "fastMode": false,
+    "concurrency": 1,
+    "channelDriver": "qa-channel",
+    "channel": "qa-channel",
+    "channelCapabilityMatrixPath": null,
+    "channelDriverSmokePath": null,
+    "scenarioIds": [
+      "channel-chat-baseline"
+    ],
+    "runtimePair": null
+  }
+}
